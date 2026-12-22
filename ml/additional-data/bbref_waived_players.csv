@@ -1,0 +1,1049 @@
+page_season,date,type,player,bbref_id,waived_by,claimed_by,text,nba_player_id
+2025,2024-06-28,waived,Seth Curry,curryse01,CHO,,The Charlotte Hornets waived Seth Curry .,203552
+2025,2024-06-29,waived,Buddy Boeheim,boehebu01,DET,,The Detroit Pistons waived Buddy Boeheim .,1631205
+2025,2024-06-29,waived,Troy Brown Jr.,browntr01,DET,,The Detroit Pistons waived Troy Brown Jr. .,1628972
+2025,2024-06-30,waived,Omer Yurtseven,yurtsom01,UTA,,The Utah Jazz waived Omer Yurtseven .,1630209
+2025,2024-06-30,waived,Chris Paul,paulch01,GSW,,The Golden State Warriors waived Chris Paul .,101108
+2025,2024-07-03,waived,Marques Bolden,boldema01,CHO,,The Charlotte Hornets waived Marques Bolden .,1629716
+2025,2024-07-06,waived,Devonte' Graham,grahade01,CHO,,The Charlotte Hornets waived Devonte' Graham .,1628984
+2025,2024-07-06,waived,Aleksej Pokusevski,pokusal01,CHO,,The Charlotte Hornets waived Aleksej Pokusevski .,1630197
+2025,2024-07-06,waived,Bryce McGowens,mcgowbr01,CHO,,The Charlotte Hornets waived Bryce McGowens .,1631121
+2025,2024-07-06,waived,Davis Bertans,bertada01,CHO,,The Charlotte Hornets waived Davis Bertans .,202722
+2025,2024-07-06,waived,Landry Shamet,shamela01,WAS,,The Washington Wizards waived Landry Shamet .,1629013
+2025,2024-07-06,waived,Paul Reed,reedpa01,PHI,,The Philadelphia 76ers waived Paul Reed .,1630194
+2025,2024-07-07,waived,Orlando Robinson,robinor01,MIA,,The Miami Heat waived Orlando Robinson .,1631115
+2025,2024-07-08,waived,Charles Bassey,bassech01,SAS,,The San Antonio Spurs waived Charles Bassey .,1629646
+2025,2024-07-09,claimed,Paul Reed,reedpa01,PHI,DET,The Detroit Pistons claimed Paul Reed on waivers from the Philadelphia 76ers .,1630194
+2025,2024-07-13,waived,Raiquan Gray,grayra01,CHI,,The Chicago Bulls waived Raiquan Gray .,1630564
+2025,2024-07-20,waived,Russell Westbrook,westbru01,UTA,,The Utah Jazz waived Russell Westbrook .,201566
+2025,2024-07-22,waived,Javon Freeman-Liberty,freemja01,TOR,,The Toronto Raptors waived Javon Freeman-Liberty .,1631241
+2025,2024-07-22,waived,Sasha Vezenkov,vezenal01,TOR,,The Toronto Raptors waived Sasha Vezenkov .,1628426
+2025,2024-07-23,waived,Reggie Jackson,jacksre01,CHO,,The Charlotte Hornets waived Reggie Jackson .,202704
+2025,2024-07-24,waived,Kenny Lofton Jr.,loftoke01,UTA,,The Utah Jazz waived Kenny Lofton Jr. .,1631254
+2025,2024-07-24,waived,Darius Bazley,bazleda01,UTA,,The Utah Jazz waived Darius Bazley .,1629647
+2025,2024-07-24,waived,Andrew Funk,funkan01,CHI,,The Chicago Bulls waived Andrew Funk .,1641847
+2025,2024-07-24,waived,Trey Jemison,jemistr01,MEM,,The Memphis Grizzlies waived Trey Jemison .,1641998
+2025,2024-07-25,waived,Zyon Pullin,pullizy01,MIA,,The Miami Heat waived Zyon Pullin .,1642389
+2025,2024-07-26,claimed,Trey Jemison,jemistr01,MEM,NOP,The New Orleans Pelicans claimed Trey Jemison on waivers from the Memphis Grizzlies .,1641998
+2025,2024-07-30,waived,Bruno Fernando,fernabr01,ATL,,The Atlanta Hawks waived Bruno Fernando .,1628981
+2025,2024-08-01,waived,Jaylin Galloway,galloja01,MIL,,The Milwaukee Bucks waived Jaylin Galloway .,1641945
+2025,2024-08-01,waived,Leaky Black,blackle01,CHO,,The Charlotte Hornets waived Leaky Black .,1641778
+2025,2024-08-07,waived,Alex Fudge,fudgeal01,DAL,,The Dallas Mavericks waived Alex Fudge .,1641788
+2025,2024-08-12,waived,Taevion Kinsey,kinseta02,UTA,,The Utah Jazz waived Taevion Kinsey .,
+2025,2024-08-21,waived,Eugene Omoruyi,omorueu01,WAS,,The Washington Wizards waived Eugene Omoruyi .,1630647
+2025,2024-08-23,waived,Matt Ryan,ryanma01,NOP,,The New Orleans Pelicans waived Matt Ryan .,1630346
+2025,2024-08-26,waived,Cameron McGriff,mcgrica01,IND,,The Indiana Pacers waived Cameron McGriff .,1630787
+2025,2024-08-26,waived,Kyle Mangas,mangaky01,IND,,The Indiana Pacers waived Kyle Mangas .,
+2025,2024-08-27,waived,Mamadi Diakite,diakima01,MEM,,The Memphis Grizzlies waived Mamadi Diakite .,1629603
+2025,2024-08-27,waived,E.J. Liddell,liddeej01,PHO,,The Phoenix Suns waived E.J. Liddell .,1630604
+2025,2024-08-27,waived,Nassir Little,littlna01,PHO,,The Phoenix Suns waived Nassir Little .,1629642
+2025,2024-08-29,waived,Dakota Mathias,mathida01,IND,,The Indiana Pacers waived Dakota Mathias .,1629751
+2025,2024-09-04,waived,Jared Brownridge,brownja04,PHI,,The Philadelphia 76ers waived Jared Brownridge .,
+2025,2024-09-05,waived,Vincent Valerio-Bodon,valervi01,LAL,,The Los Angeles Lakers waived Vincent Valerio-Bodon .,
+2025,2024-09-06,waived,Alex Fudge,fudgeal01,LAL,,The Los Angeles Lakers waived Alex Fudge .,1641788
+2025,2024-09-11,waived,Tyson Etienne,etienty01,BRK,,The Brooklyn Nets waived Tyson Etienne .,1630623
+2025,2024-09-12,waived,Ibou Badji,badjiib01,MIL,,The Milwaukee Bucks waived Ibou Badji .,1630641
+2025,2024-09-12,waived,Malik Williams,willima11,MIA,,The Miami Heat waived Malik Williams .,1642013
+2025,2024-09-12,waived,Bryson Warren,warrebr01,MIA,,The Miami Heat waived Bryson Warren .,
+2025,2024-09-13,waived,Jordan Schakel,schakjo01,BOS,,The Boston Celtics waived Jordan Schakel .,1630648
+2025,2024-09-15,waived,Jamaree Bouyea,bouyeja01,SAS,,The San Antonio Spurs waived Jamaree Bouyea .,1631123
+2025,2024-09-16,waived,Blake Hinson,hinsobl01,LAL,,The Los Angeles Lakers waived Blake Hinson .,1642396
+2025,2024-09-18,waived,Devon Higgs,higgsde01,DET,,The Detroit Pistons waived Devon Higgs .,
+2025,2024-09-18,waived,Sam Peek,peeksa01,DET,,The Detroit Pistons waived Sam Peek .,
+2025,2024-09-19,waived,Tre Scott,scotttr01,ORL,,The Orlando Magic waived Tre Scott .,1630286
+2025,2024-09-19,waived,Myron Gardner,gardnmy01,ORL,,The Orlando Magic waived Myron Gardner .,1642066
+2025,2024-09-20,waived,Javan Johnson,johnsja07,GSW,,The Golden State Warriors waived Javan Johnson .,
+2025,2024-09-20,waived,Yuri Collins,colliyu01,GSW,,The Golden State Warriors waived Yuri Collins .,1641879
+2025,2024-09-20,waived,Keshawn Justice,justike01,UTA,,The Utah Jazz waived Keshawn Justice .,
+2025,2024-09-20,waived,A.J. Griffin,griffaj01,HOU,,The Houston Rockets waived A.J. Griffin .,1631100
+2025,2024-09-21,waived,Patrick Gardner,gardnpa01,BRK,,The Brooklyn Nets waived Patrick Gardner .,
+2025,2024-09-21,waived,Donta Scott,scottdo01,GSW,,The Golden State Warriors waived Donta Scott .,
+2025,2024-09-23,waived,Dylan Disu,disudy01,TOR,,The Toronto Raptors waived Dylan Disu .,
+2025,2024-09-23,waived,Derrick Rose,rosede01,MEM,,The Memphis Grizzlies waived Derrick Rose .,201565
+2025,2024-09-23,waived,Joey Hauser,hausejo01,ATL,,The Atlanta Hawks waived Joey Hauser .,
+2025,2024-09-24,waived,Quincy Guerrier,guerrqu01,TOR,,The Toronto Raptors waived Quincy Guerrier .,
+2025,2024-09-24,waived,Galen Robinson Jr.,robinga01,NOP,,The New Orleans Pelicans waived Galen Robinson Jr. .,
+2025,2024-09-24,waived,Daeqwon Plowden,plowdda01,GSW,,The Golden State Warriors waived Daeqwon Plowden .,1631342
+2025,2024-09-24,waived,Nae'qwan Tomlin,tomlina01,CLE,,The Cleveland Cavaliers waived Nae'qwan Tomlin .,1641772
+2025,2024-09-24,waived,Gabe Osabuohien,osabuga01,CLE,,The Cleveland Cavaliers waived Gabe Osabuohien .,
+2025,2024-09-24,waived,Joel Soriano,soriajo01,CHO,,The Charlotte Hornets waived Joel Soriano .,
+2025,2024-09-25,waived,Dane Goodwin,goodwda02,UTA,,The Utah Jazz waived Dane Goodwin .,
+2025,2024-09-25,waived,Kennedy Chandler,chandke01,TOR,,The Toronto Raptors waived Kennedy Chandler .,1631113
+2025,2024-09-25,waived,Justin Powell,powelju01,SAC,,The Sacramento Kings waived Justin Powell .,
+2025,2024-09-25,waived,Dexter Dennis,dennide01,SAC,,The Sacramento Kings waived Dexter Dennis .,1641926
+2025,2024-09-25,waived,Philip Alston,alstoph01,MIL,,The Milwaukee Bucks waived Philip Alston .,
+2025,2024-09-25,waived,RaeQuan Battle,battlra01,CHO,,The Charlotte Hornets waived RaeQuan Battle .,
+2025,2024-09-26,waived,Trevor Keels,keelstr01,MIN,,The Minnesota Timberwolves waived Trevor Keels .,1631211
+2025,2024-09-26,waived,Jaden Shackelford,shackja01,PHO,,The Phoenix Suns waived Jaden Shackelford .,
+2025,2024-09-26,waived,Tyrese Samuel,samuety01,PHO,,The Phoenix Suns waived Tyrese Samuel .,
+2025,2024-09-26,waived,Babacar Sane,saneba01,UTA,,The Utah Jazz waived Babacar Sane .,
+2025,2024-09-26,waived,David Jones,jonesda06,PHI,,The Philadelphia 76ers waived David Jones .,1642357
+2025,2024-09-26,waived,E.J. Harkless,harklej01,LAC,,The Los Angeles Clippers waived E.J. Harkless .,1641989
+2025,2024-09-27,waived,Keisei Tominaga,tominke01,IND,,The Indiana Pacers waived Keisei Tominaga .,
+2025,2024-09-27,waived,Tyler Polley,pollety01,IND,,The Indiana Pacers waived Tyler Polley .,
+2025,2024-09-27,waived,Jameer Nelson Jr.,nelsoja02,SAS,,The San Antonio Spurs waived Jameer Nelson Jr. .,
+2025,2024-09-27,waived,Henri Drell,drellhe01,POR,,The Portland Trail Blazers waived Henri Drell .,1630929
+2025,2024-09-27,waived,Joirdon Karl Nicholas,nichojo01,ATL,,The Atlanta Hawks waived Joirdon Karl Nicholas .,
+2025,2024-09-27,waived,Jordan Bowden,bowdejo01,ATL,,The Atlanta Hawks waived Jordan Bowden .,
+2025,2024-09-28,waived,Chuma Okeke,okekech01,NYK,,The New York Knicks waived Chuma Okeke .,1629643
+2025,2024-09-28,waived,Marcus Morris,morrima03,NYK,,The New York Knicks waived Marcus Morris .,202694
+2025,2024-09-28,waived,Chasson Randle,randlch01,MIN,,The Minnesota Timberwolves waived Chasson Randle .,1626184
+2025,2024-09-28,waived,Jaylen Sims,simsja01,CHO,,The Charlotte Hornets waived Jaylen Sims .,1631301
+2025,2024-09-29,waived,Josiah James,jamesjo01,IND,,The Indiana Pacers waived Josiah James .,
+2025,2024-09-30,waived,David Stockton,stockda01,PHO,,The Phoenix Suns waived David Stockton .,204065
+2025,2024-09-30,waived,Izaiah Brockington,brockiz01,NOP,,The New Orleans Pelicans waived Izaiah Brockington .,1631167
+2025,2024-10-01,waived,David Muoka,muokada01,POR,,The Portland Trail Blazers waived David Muoka .,
+2025,2024-10-02,waived,Marcus Domask,domasma01,CHI,,The Chicago Bulls waived Marcus Domask .,
+2025,2024-10-02,waived,Caleb McConnell,mcconca01,CHO,,The Charlotte Hornets waived Caleb McConnell .,
+2025,2024-10-02,waived,Marcus Garrett,garrema01,CHO,,The Charlotte Hornets waived Marcus Garrett .,1630585
+2025,2024-10-02,waived,Jaedon LeDee,ledeeja01,MIN,,The Minnesota Timberwolves waived Jaedon LeDee .,
+2025,2024-10-03,waived,Joshua Primo,primojo01,CHI,,The Chicago Bulls waived Joshua Primo .,1630563
+2025,2024-10-06,waived,Ben Coupet Jr.,coupebe01,CHI,,The Chicago Bulls waived Ben Coupet Jr. .,
+2025,2024-10-07,waived,Jahmir Young,youngja05,DEN,,The Denver Nuggets waived Jahmir Young .,1642443
+2025,2024-10-07,waived,Jaylin Williams,willija08,DEN,,The Denver Nuggets waived Jaylin Williams .,1631119
+2025,2024-10-07,waived,Gabe McGlothan,mcgloga01,DEN,,The Denver Nuggets waived Gabe McGlothan .,1642440
+2025,2024-10-08,waived,Isaiah Wong,wongis01,UTA,,The Utah Jazz waived Isaiah Wong .,1631209
+2025,2024-10-08,waived,Taevion Kinsey,kinseta02,UTA,,The Utah Jazz waived Taevion Kinsey .,
+2025,2024-10-08,waived,Max Abmas,abmasma01,UTA,,The Utah Jazz waived Max Abmas .,
+2025,2024-10-08,waived,A.J. Lawson,lawsoaj01,DAL,,The Dallas Mavericks waived A.J. Lawson .,1630639
+2025,2024-10-08,waived,Tristan Enaruna,enarutr01,BOS,,The Boston Celtics waived Tristan Enaruna .,1642400
+2025,2024-10-08,waived,Tony Bradley,bradlto01,ATL,,The Atlanta Hawks waived Tony Bradley .,1628396
+2025,2024-10-09,waived,RayJ Dennis,dennira01,LAC,,The Los Angeles Clippers waived RayJ Dennis .,1642484
+2025,2024-10-09,waived,Alex O'Connell,oconnal01,NYK,,The New York Knicks waived Alex O'Connell .,
+2025,2024-10-09,waived,Damion Baugh,baughda01,NYK,,The New York Knicks waived Damion Baugh .,1641878
+2025,2024-10-09,waived,Boo Buie,buiebo01,NYK,,The New York Knicks waived Boo Buie .,
+2025,2024-10-09,waived,Duane Washington Jr.,washidu02,CHO,,The Charlotte Hornets waived Duane Washington Jr. .,1630613
+2025,2024-10-09,waived,Jaylen Nowell,nowelja01,WAS,,The Washington Wizards waived Jaylen Nowell .,1629669
+2025,2024-10-10,waived,Caleb Daniels,danieca02,MIA,,The Miami Heat waived Caleb Daniels .,
+2025,2024-10-10,waived,Matt Ryan,ryanma01,NOP,,The New Orleans Pelicans waived Matt Ryan .,1630346
+2025,2024-10-10,waived,Adonis Arms,armsad01,NOP,,The New Orleans Pelicans waived Adonis Arms .,
+2025,2024-10-10,waived,Moses Brown,brownmo01,NYK,,The New York Knicks waived Moses Brown .,1629650
+2025,2024-10-11,waived,Miller Kopp,koppmi01,OKC,,The Oklahoma City Thunder waived Miller Kopp .,
+2025,2024-10-12,waived,Kira Lewis Jr.,lewiski01,WAS,,The Washington Wizards waived Kira Lewis Jr. .,1630184
+2025,2024-10-12,waived,Leaky Black,blackle01,WAS,,The Washington Wizards waived Leaky Black .,1641778
+2025,2024-10-12,waived,Nate Darling,darlina01,LAC,,The Los Angeles Clippers waived Nate Darling .,1630268
+2025,2024-10-12,waived,Javon Freeman-Liberty,freemja01,CHI,,The Chicago Bulls waived Javon Freeman-Liberty .,1631241
+2025,2024-10-12,waived,Javonte Cooke,cookeja01,OKC,,The Oklahoma City Thunder waived Javonte Cooke .,1631451
+2025,2024-10-12,waived,Javonte Smart,smartja01,ORL,,The Orlando Magic waived Javonte Smart .,1630606
+2025,2024-10-13,waived,Erik Stevenson,steveer01,WAS,,The Washington Wizards waived Erik Stevenson .,
+2025,2024-10-13,waived,Nate Mensah,mensana01,SAS,,The San Antonio Spurs waived Nate Mensah .,1641877
+2025,2024-10-13,waived,Mark Armstrong,armstma01,BRK,,The Brooklyn Nets waived Mark Armstrong .,
+2025,2024-10-14,waived,Moses Wood,woodmo01,PHO,,The Phoenix Suns waived Moses Wood .,
+2025,2024-10-14,waived,Mamadi Diakite,diakima01,PHO,,The Phoenix Suns waived Mamadi Diakite .,1629603
+2025,2024-10-14,waived,Chase Jeter,jeterch01,OKC,,The Oklahoma City Thunder waived Chase Jeter .,
+2025,2024-10-14,waived,Jalen Crutcher,crutcja01,NOP,,The New Orleans Pelicans waived Jalen Crutcher .,1630622
+2025,2024-10-14,waived,Markquis Nowell,nowelma01,HOU,,The Houston Rockets waived Markquis Nowell .,1641806
+2025,2024-10-14,waived,Thon Maker,makerth01,HOU,,The Houston Rockets waived Thon Maker .,1627748
+2025,2024-10-14,waived,Jacob Gilyard,gilyaja01,CLE,,The Cleveland Cavaliers waived Jacob Gilyard .,1631367
+2025,2024-10-15,waived,Isaiah Miller,milleis01,SAS,,The San Antonio Spurs waived Isaiah Miller .,
+2025,2024-10-15,waived,Skylar Mays,mayssk01,MIN,,The Minnesota Timberwolves waived Skylar Mays .,1630219
+2025,2024-10-15,waived,Terence Davis,daviste02,MIL,,The Milwaukee Bucks waived Terence Davis .,1629056
+2025,2024-10-15,waived,Jahlil Okafor,okafoja01,IND,,The Indiana Pacers waived Jahlil Okafor .,1626143
+2025,2024-10-15,waived,Kendall Brown,brownke03,IND,,The Indiana Pacers waived Kendall Brown .,1631112
+2025,2024-10-15,waived,Zhaire Smith,smithzh01,CLE,,The Cleveland Cavaliers waived Zhaire Smith .,1629015
+2025,2024-10-16,waived,Jordan Tucker,tuckejo01,PHI,,The Philadelphia 76ers waived Jordan Tucker .,
+2025,2024-10-16,waived,Isaiah Mobley,mobleis01,PHI,,The Philadelphia 76ers waived Isaiah Mobley .,1630600
+2025,2024-10-16,waived,Judah Mintz,mintzju01,PHI,,The Philadelphia 76ers waived Judah Mintz .,
+2025,2024-10-16,waived,Max Fiedler,fiedlma01,PHI,,The Philadelphia 76ers waived Max Fiedler .,
+2025,2024-10-16,waived,David Johnson,johnsda08,MEM,,The Memphis Grizzlies waived David Johnson .,1630525
+2025,2024-10-16,waived,Tosan Evbuomwan,evbuoto01,DET,,The Detroit Pistons waived Tosan Evbuomwan .,1641787
+2025,2024-10-16,waived,Jalen McDaniels,mcdanja01,SAS,,The San Antonio Spurs waived Jalen McDaniels .,1629667
+2025,2024-10-16,waived,James Akinjo,akinjja01,MIL,,The Milwaukee Bucks waived James Akinjo .,
+2025,2024-10-16,waived,Charles Bediako,bediach01,DEN,,The Denver Nuggets waived Charles Bediako .,1641777
+2025,2024-10-16,waived,Will Richardson,richawi01,DEN,,The Denver Nuggets waived Will Richardson .,
+2025,2024-10-16,waived,Andrew Funk,funkan01,DEN,,The Denver Nuggets waived Andrew Funk .,1641847
+2025,2024-10-16,waived,K.J. Jones II,joneskj01,BRK,,The Brooklyn Nets waived K.J. Jones II .,
+2025,2024-10-16,waived,Dmytro Skapintsev,skapidm01,BOS,,The Boston Celtics waived Dmytro Skapintsev .,1631376
+2025,2024-10-16,waived,Justin Lewis,lewisju02,UTA,,The Utah Jazz waived Justin Lewis .,1631171
+2025,2024-10-16,waived,Elfrid Payton,paytoel01,NOP,,The New Orleans Pelicans waived Elfrid Payton .,203901
+2025,2024-10-16,waived,Josh Oduro,odurojo01,NOP,,The New Orleans Pelicans waived Josh Oduro .,1642490
+2025,2024-10-16,waived,Trhae Mitchell,mitchtr01,NOP,,The New Orleans Pelicans waived Trhae Mitchell .,
+2025,2024-10-16,waived,Keion Brooks,brookke02,NOP,,The New Orleans Pelicans waived Keion Brooks .,1631232
+2025,2024-10-16,waived,James Bouknight,bouknja01,POR,,The Portland Trail Blazers waived James Bouknight .,1630547
+2025,2024-10-16,waived,Alex Reese,reeseal01,OKC,,The Oklahoma City Thunder waived Alex Reese .,1642024
+2025,2024-10-16,waived,Robert Baker Jr.,bakerro02,ORL,,The Orlando Magic waived Robert Baker Jr. .,
+2025,2024-10-16,waived,Jarkel Joiner,joineja01,ATL,,The Atlanta Hawks waived Jarkel Joiner .,
+2025,2024-10-17,waived,Devonte' Graham,grahade01,POR,,The Portland Trail Blazers waived Devonte' Graham .,1628984
+2025,2024-10-17,waived,Paul Watson,watsopa01,PHO,,The Phoenix Suns waived Paul Watson .,1628778
+2025,2024-10-17,waived,Justise Winslow,winslju01,MIL,,The Milwaukee Bucks waived Justise Winslow .,1626159
+2025,2024-10-17,waived,Henry Ellenson,ellenhe01,MIN,,The Minnesota Timberwolves waived Henry Ellenson .,1627740
+2025,2024-10-17,waived,Lamar Stevens,stevela01,DET,,The Detroit Pistons waived Lamar Stevens .,1630205
+2025,2024-10-17,waived,Tolu Smith,smithto05,DET,,The Detroit Pistons waived Tolu Smith .,1642449
+2025,2024-10-17,waived,Dereon Seabron,seabrde01,DET,,The Detroit Pistons waived Dereon Seabron .,1631220
+2025,2024-10-17,waived,Javante McCoy,mccoyja01,DET,,The Detroit Pistons waived Javante McCoy .,1631322
+2025,2024-10-17,waived,Aaron Estrada,estraaa01,DET,,The Detroit Pistons waived Aaron Estrada .,
+2025,2024-10-17,waived,Kenny Lofton Jr.,loftoke01,CHI,,The Chicago Bulls waived Kenny Lofton Jr. .,1631254
+2025,2024-10-17,waived,Onuralp Bitim,bitimon01,CHI,,The Chicago Bulls waived Onuralp Bitim .,1641931
+2025,2024-10-17,waived,Hason Ward,wardha01,BOS,,The Boston Celtics waived Hason Ward .,
+2025,2024-10-17,waived,Jay Scrubb,scrubja01,BOS,,The Boston Celtics waived Jay Scrubb .,1630206
+2025,2024-10-17,waived,Ron Harper,harpero02,BOS,,The Boston Celtics waived Ron Harper .,1631199
+2025,2024-10-18,waived,Boogie Ellis,ellisbo03,SAC,,The Sacramento Kings waived Boogie Ellis .,
+2025,2024-10-18,waived,Cormac Ryan,ryanco01,OKC,,The Oklahoma City Thunder waived Cormac Ryan .,1642504
+2025,2024-10-18,waived,Buddy Boeheim,boehebu01,OKC,,The Oklahoma City Thunder waived Buddy Boeheim .,1631205
+2025,2024-10-18,waived,Jamarion Sharp,sharpja01,DAL,,The Dallas Mavericks waived Jamarion Sharp .,
+2025,2024-10-18,waived,Emanuel Miller,milleem01,DAL,,The Dallas Mavericks waived Emanuel Miller .,1641801
+2025,2024-10-18,waived,A.J. Lawson,lawsoaj01,DAL,,The Dallas Mavericks waived A.J. Lawson .,1630639
+2025,2024-10-18,waived,Keyontae Johnson,johnske08,CHO,,The Charlotte Hornets waived Keyontae Johnson .,1641749
+2025,2024-10-18,waived,Harry Giles,gilesha01,CHO,,The Charlotte Hornets waived Harry Giles .,1628385
+2025,2024-10-18,waived,Charlie Brown Jr.,brownch02,CHO,,The Charlotte Hornets waived Charlie Brown Jr. .,1629718
+2025,2024-10-18,waived,Daeqwon Plowden,plowdda01,ATL,,The Atlanta Hawks waived Daeqwon Plowden .,1631342
+2025,2024-10-18,waived,Kevon Harris,harrike01,ATL,,The Atlanta Hawks waived Kevon Harris .,1630284
+2025,2024-10-18,waived,Mouhamadou Gueye,gueyemo01,WAS,,The Washington Wizards waived Mouhamadou Gueye .,1631338
+2025,2024-10-18,waived,Taylor Funk,funkta01,WAS,,The Washington Wizards waived Taylor Funk .,
+2025,2024-10-18,waived,John Butler,butlejo01,WAS,,The Washington Wizards waived John Butler .,1631219
+2025,2024-10-18,waived,Drew Timme,timmedr01,SAC,,The Sacramento Kings waived Drew Timme .,1631166
+2025,2024-10-18,waived,Skal Labissiere,labissk01,SAC,,The Sacramento Kings waived Skal Labissiere .,1627746
+2025,2024-10-18,waived,Antoine Davis,davisan03,SAC,,The Sacramento Kings waived Antoine Davis .,
+2025,2024-10-18,waived,Brodric Thomas,thomabr01,SAC,,The Sacramento Kings waived Brodric Thomas .,1630271
+2025,2024-10-18,waived,Nick Muszynski,muszyni01,POR,,The Portland Trail Blazers waived Nick Muszynski .,
+2025,2024-10-18,waived,Eugene Omoruyi,omorueu01,MIN,,The Minnesota Timberwolves waived Eugene Omoruyi .,1630647
+2025,2024-10-18,waived,Kylor Kelley,kelleky01,LAL,,The Los Angeles Lakers waived Kylor Kelley .,1630283
+2025,2024-10-18,waived,Cole Swider,swideco01,IND,,The Indiana Pacers waived Cole Swider .,1631306
+2025,2024-10-18,waived,Elijah Hughes,hugheel01,CLE,,The Cleveland Cavaliers waived Elijah Hughes .,1630190
+2025,2024-10-18,waived,Darius Brown II,brownda04,CLE,,The Cleveland Cavaliers waived Darius Brown II .,1642468
+2025,2024-10-18,waived,Jordan Goodwin,goodwjo01,LAL,,The Los Angeles Lakers waived Jordan Goodwin .,1630692
+2025,2024-10-18,waived,Terry Taylor,taylote01,SAC,,The Sacramento Kings waived Terry Taylor .,1630678
+2025,2024-10-19,waived,Jared Rhoden,rhodeja01,TOR,,The Toronto Raptors waived Jared Rhoden .,1631197
+2025,2024-10-19,waived,B.J. Boston,bostobr01,SAS,,The San Antonio Spurs waived B.J. Boston .,1630527
+2025,2024-10-19,waived,Jared Butler,butleja02,WAS,,The Washington Wizards waived Jared Butler .,1630215
+2025,2024-10-19,waived,Jahmi'us Ramsey,ramseja01,TOR,,The Toronto Raptors waived Jahmi'us Ramsey .,1630186
+2025,2024-10-19,waived,Kevin Obanor,obanoke01,TOR,,The Toronto Raptors waived Kevin Obanor .,
+2025,2024-10-19,waived,Malachi Flynn,flynnma01,SAS,,The San Antonio Spurs waived Malachi Flynn .,1630201
+2025,2024-10-19,waived,Jamaree Bouyea,bouyeja01,SAS,,The San Antonio Spurs waived Jamaree Bouyea .,1631123
+2025,2024-10-19,waived,Shareef O'Neal,onealsh02,SAC,,The Sacramento Kings waived Shareef O'Neal .,
+2025,2024-10-19,waived,Frank Kaminsky,kaminfr01,PHO,,The Phoenix Suns waived Frank Kaminsky .,1626163
+2025,2024-10-19,waived,Ethan Thompson,thompet01,ORL,,The Orlando Magic waived Ethan Thompson .,1630679
+2025,2024-10-19,waived,Jalen Slawson,slawsja01,ORL,,The Orlando Magic waived Jalen Slawson .,1641771
+2025,2024-10-19,waived,Alex Morales,moralal01,ORL,,The Orlando Magic waived Alex Morales .,1631457
+2025,2024-10-19,waived,Jarrett Culver,culveja01,ORL,,The Orlando Magic waived Jarrett Culver .,1629633
+2025,2024-10-19,waived,Malevy Leons,leonsma01,OKC,,The Oklahoma City Thunder waived Malevy Leons .,1642502
+2025,2024-10-19,waived,T.J. Warren,warretj01,NYK,,The New York Knicks waived T.J. Warren .,203933
+2025,2024-10-19,waived,Landry Shamet,shamela01,NYK,,The New York Knicks waived Landry Shamet .,1629013
+2025,2024-10-19,waived,Chuma Okeke,okekech01,NYK,,The New York Knicks waived Chuma Okeke .,1629643
+2025,2024-10-19,waived,Jalen Lewis,lewisja02,MIL,,The Milwaukee Bucks waived Jalen Lewis .,
+2025,2024-10-19,waived,Warren Washington,washiwa01,MIA,,The Miami Heat waived Warren Washington .,
+2025,2024-10-19,waived,Isaiah Stevens,steveis01,MIA,,The Miami Heat waived Isaiah Stevens .,1641815
+2025,2024-10-19,waived,Zyon Pullin,pullizy01,MIA,,The Miami Heat waived Zyon Pullin .,1642389
+2025,2024-10-19,waived,Nassir Little,littlna01,MIA,,The Miami Heat waived Nassir Little .,1629642
+2025,2024-10-19,waived,Maozinha Pereira,pereima01,MEM,,The Memphis Grizzlies waived Maozinha Pereira .,1641970
+2025,2024-10-19,waived,Miye Oni,onimi01,MEM,,The Memphis Grizzlies waived Miye Oni .,1629671
+2025,2024-10-19,waived,Miles Norris,norrimi01,MEM,,The Memphis Grizzlies waived Miles Norris .,1641936
+2025,2024-10-19,waived,Armando Bacot,bacotar01,MEM,,The Memphis Grizzlies waived Armando Bacot .,
+2025,2024-10-19,waived,Grayson Murphy,murphgr01,LAL,,The Los Angeles Lakers waived Grayson Murphy .,
+2025,2024-10-19,waived,Alondes Williams,willial06,LAC,,The Los Angeles Clippers waived Alondes Williams .,1631214
+2025,2024-10-19,waived,Braxton Key,keybr01,LAC,,The Los Angeles Clippers waived Braxton Key .,1630296
+2025,2024-10-19,waived,EJ Harkless,harklej01,LAC,,The Los Angeles Clippers waived EJ Harkless .,1641989
+2025,2024-10-19,waived,Tosan Evbuomwan,evbuoto01,LAC,,The Los Angeles Clippers waived Tosan Evbuomwan .,1641787
+2025,2024-10-19,waived,Jermaine Samuels,samueje01,HOU,,The Houston Rockets waived Jermaine Samuels .,1631257
+2025,2024-10-19,waived,Nate Hinton,hintona01,HOU,,The Houston Rockets waived Nate Hinton .,1630207
+2025,2024-10-19,waived,Matt Bradley,bradlma01,HOU,,The Houston Rockets waived Matt Bradley .,
+2025,2024-10-19,waived,Kevin Knox,knoxke01,GSW,,The Golden State Warriors waived Kevin Knox .,1628995
+2025,2024-10-19,waived,Jackson Rowe,roweja01,GSW,,The Golden State Warriors waived Jackson Rowe .,1642050
+2025,2024-10-19,waived,Blake Hinson,hinsobl01,GSW,,The Golden State Warriors waived Blake Hinson .,1642396
+2025,2024-10-19,waived,Jarod Lucas,lucasja02,DAL,,The Dallas Mavericks waived Jarod Lucas .,
+2025,2024-10-19,waived,Jamir Chaplin,chaplja01,DAL,,The Dallas Mavericks waived Jamir Chaplin .,
+2025,2024-10-19,waived,Pete Nance,nancepe01,CLE,,The Cleveland Cavaliers waived Pete Nance .,1631250
+2025,2024-10-19,waived,Jules Bernard,bernaju01,CLE,,The Cleveland Cavaliers waived Jules Bernard .,1631262
+2025,2024-10-19,waived,Killian Hayes,hayeski01,BRK,,The Brooklyn Nets waived Killian Hayes .,1630165
+2025,2024-10-19,waived,Amari Bailey,baileam01,BRK,,The Brooklyn Nets waived Amari Bailey .,1641735
+2025,2024-10-19,waived,Lonnie Walker,walkelo01,BOS,,The Boston Celtics waived Lonnie Walker .,1629022
+2025,2024-10-19,waived,Jordan Schakel,schakjo01,BOS,,The Boston Celtics waived Jordan Schakel .,1630648
+2025,2024-10-19,waived,Colin Castleton,castlco01,LAL,,The Los Angeles Lakers waived Colin Castleton .,1630658
+2025,2024-10-19,waived,Anžejs Pasečņiks,pasecan01,MIL,,The Milwaukee Bucks waived Anžejs Pasečņiks .,1628394
+2025,2024-10-19,waived,Branden Carlson,carlsbr01,TOR,,The Toronto Raptors waived Branden Carlson .,1642382
+2025,2024-10-21,claimed,Jared Rhoden,rhodeja01,TOR,CHO,The Charlotte Hornets claimed Jared Rhoden on waivers from the Toronto Raptors .,1631197
+2025,2024-10-21,waived,RayJ Dennis,dennira01,WAS,,The Washington Wizards waived RayJ Dennis .,1642484
+2025,2024-10-21,waived,Malcolm Hill,hillma01,NOP,,The New Orleans Pelicans waived Malcolm Hill .,1630792
+2025,2024-10-21,waived,Keita Bates-Diop,bateske01,MIN,,The Minnesota Timberwolves waived Keita Bates-Diop .,1628966
+2025,2024-10-21,claimed,B.J. Boston,bostobr01,SAS,NOP,The New Orleans Pelicans claimed B.J. Boston on waivers from the San Antonio Spurs .,1630527
+2025,2024-10-31,waived,Alex Reese,reeseal01,OKC,,The Oklahoma City Thunder waived Alex Reese .,1642024
+2025,2024-11-16,waived,Malevy Leons,leonsma01,OKC,,The Oklahoma City Thunder waived Malevy Leons .,1642502
+2025,2024-11-20,waived,Jaylen Nowell,nowelja01,NOP,,The New Orleans Pelicans waived Jaylen Nowell .,1629669
+2025,2024-11-22,waived,Jason Preston,prestja01,UTA,,The Utah Jazz waived Jason Preston .,1630554
+2025,2024-11-30,waived,Jared Rhoden,rhodeja01,CHO,,The Charlotte Hornets waived Jared Rhoden .,1631197
+2025,2024-12-03,waived,Lester Quinones,quinole01,PHI,,The Philadelphia 76ers waived Lester Quinones .,1631311
+2025,2024-12-03,waived,Elfrid Payton,paytoel01,NOP,,The New Orleans Pelicans waived Elfrid Payton .,203901
+2025,2024-12-09,waived,Moses Brown,brownmo01,IND,,The Indiana Pacers waived Moses Brown .,1629650
+2025,2024-12-10,waived,D.J. Carton,cartodj01,TOR,,The Toronto Raptors waived D.J. Carton .,1630618
+2025,2024-12-15,waived,Yongxi Cui,cuiyo01,BRK,,The Brooklyn Nets waived Yongxi Cui .,1642385
+2025,2024-12-15,waived,Paul Reed,reedpa01,DET,,The Detroit Pistons waived Paul Reed .,1630194
+2025,2024-12-16,waived,Javante McCoy,mccoyja01,DET,,The Detroit Pistons waived Javante McCoy .,1631322
+2025,2024-12-18,waived,Seth Lundy,lundyse01,ATL,,The Atlanta Hawks waived Seth Lundy .,1641754
+2025,2024-12-22,waived,Matt Ryan,ryanma01,NYK,,The New York Knicks waived Matt Ryan .,1630346
+2025,2024-12-24,waived,Boo Buie,buiebo01,NYK,,The New York Knicks waived Boo Buie .,
+2025,2024-12-27,waived,D.J. Steward,stewadj01,CHI,,The Chicago Bulls waived D.J. Steward .,1630569
+2025,2024-12-28,waived,P.J. Dozier,doziepj01,MIN,,The Minnesota Timberwolves waived P.J. Dozier .,1628408
+2025,2025-01-01,waived,Tristan Newton,newtotr01,IND,,The Indiana Pacers waived Tristan Newton .,1641803
+2025,2025-01-01,waived,David Jones,jonesda06,UTA,,The Utah Jazz waived David Jones .,1642357
+2025,2025-01-01,waived,Jaylen Martin,martija02,BRK,,The Brooklyn Nets waived Jaylen Martin .,1641798
+2025,2025-01-03,claimed,Tristan Newton,newtotr01,IND,MIN,The Minnesota Timberwolves claimed Tristan Newton on waivers from the Indiana Pacers .,1641803
+2025,2025-01-03,waived,Daishen Nix,nixda01,MIN,,The Minnesota Timberwolves waived Daishen Nix .,1630227
+2025,2025-01-06,waived,Alondes Williams,willial06,DET,,The Detroit Pistons waived Alondes Williams .,1631214
+2025,2025-01-06,waived,Cole Swider,swideco01,DET,,The Detroit Pistons waived Cole Swider .,1631306
+2025,2025-01-07,waived,Bruno Fernando,fernabr01,TOR,,The Toronto Raptors waived Bruno Fernando .,1628981
+2025,2025-01-07,waived,Orlando Robinson,robinor01,SAC,,The Sacramento Kings waived Orlando Robinson .,1631115
+2025,2025-01-07,waived,Pete Nance,nancepe01,PHI,,The Philadelphia 76ers waived Pete Nance .,1631250
+2025,2025-01-07,waived,Branden Carlson,carlsbr01,OKC,,The Oklahoma City Thunder waived Branden Carlson .,1642382
+2025,2025-01-09,waived,Trey Jemison,jemistr01,NOP,,The New Orleans Pelicans waived Trey Jemison .,1641998
+2025,2025-01-10,waived,Colin Castleton,castlco01,MEM,,The Memphis Grizzlies waived Colin Castleton .,1630658
+2025,2025-01-15,waived,Quincy Olivari,olivaqu01,LAL,,The Los Angeles Lakers waived Quincy Olivari .,1642439
+2025,2025-01-26,waived,Jazian Gortman,gortmja01,DAL,,The Dallas Mavericks waived Jazian Gortman .,1641789
+2025,2025-02-02,waived,Mohamed Bamba,bambamo01,UTA,,The Utah Jazz waived Mohamed Bamba .,1628964
+2025,2025-02-03,waived,Chris Duarte,duartch01,CHI,,The Chicago Bulls waived Chris Duarte .,1630537
+2025,2025-02-03,waived,Torrey Craig,craigto01,CHI,,The Chicago Bulls waived Torrey Craig .,1628470
+2025,2025-02-06,waived,David Roddy,roddyda01,ATL,,The Atlanta Hawks waived David Roddy .,1631223
+2025,2025-02-06,waived,Jalen Hood-Schifino,hoodsja01,UTA,,The Utah Jazz waived Jalen Hood-Schifino .,1641720
+2025,2025-02-06,waived,Wendell Moore Jr.,moorewe01,DET,,The Detroit Pistons waived Wendell Moore Jr. .,1631111
+2025,2025-02-06,waived,Daniel Theis,theisda01,OKC,,The Oklahoma City Thunder waived Daniel Theis .,1628464
+2025,2025-02-06,waived,Reggie Jackson,jacksre01,WAS,,The Washington Wizards waived Reggie Jackson .,202704
+2025,2025-02-06,waived,Pete Nance,nancepe01,PHI,,The Philadelphia 76ers waived Pete Nance .,1631250
+2025,2025-02-06,waived,Jaden Springer,sprinja01,HOU,,The Houston Rockets waived Jaden Springer .,1630531
+2025,2025-02-06,waived,Sidy Cissoko,cissosi01,WAS,,The Washington Wizards waived Sidy Cissoko .,1631321
+2025,2025-02-07,waived,Patrick Baldwin Jr.,baldwpa01,SAS,,The San Antonio Spurs waived Patrick Baldwin Jr. .,1631116
+2025,2025-02-07,waived,Armel Traore,armeltr01,LAL,,The Los Angeles Lakers waived Armel Traore .,1642422
+2025,2025-02-08,waived,Taze Moore,mooreta02,POR,,The Portland Trail Blazers waived Taze Moore .,1631386
+2025,2025-02-08,waived,James Wiseman,wisemja01,TOR,,The Toronto Raptors waived James Wiseman .,1630164
+2025,2025-02-08,waived,Bones Hyland,hylanbo01,ATL,,The Atlanta Hawks waived Bones Hyland .,1630538
+2025,2025-02-08,waived,Alex Len,lenal01,WAS,,The Washington Wizards waived Alex Len .,203458
+2025,2025-02-08,waived,Ben Simmons,simmobe01,BRK,,The Brooklyn Nets waived Ben Simmons .,1627732
+2025,2025-02-09,waived,Josh Richardson,richajo01,UTA,,The Utah Jazz waived Josh Richardson .,1626196
+2025,2025-02-11,waived,Christian Wood,woodch01,LAL,,The Los Angeles Lakers waived Christian Wood .,1626174
+2025,2025-02-13,waived,Chuma Okeke,okekech01,PHI,,The Philadelphia 76ers waived Chuma Okeke .,1629643
+2025,2025-02-13,waived,Isaiah Wong,wongis01,CHO,,The Charlotte Hornets waived Isaiah Wong .,1631209
+2025,2025-02-17,waived,Jaylen Nowell,nowelja01,WAS,,The Washington Wizards waived Jaylen Nowell .,1629669
+2025,2025-02-19,waived,Adama Sanogo,sanogad01,CHI,,The Chicago Bulls waived Adama Sanogo .,1641766
+2025,2025-02-20,waived,Bojan Bogdanovic,bogdabo02,BRK,,The Brooklyn Nets waived Bojan Bogdanovic .,202711
+2025,2025-02-20,waived,Javonte Green,greenja02,NOP,,The New Orleans Pelicans waived Javonte Green .,1629750
+2025,2025-02-21,waived,Johnny Davis,davisjo06,MEM,,The Memphis Grizzlies waived Johnny Davis .,1631098
+2025,2025-02-22,waived,Erik Stevenson,steveer01,WAS,,The Washington Wizards waived Erik Stevenson .,
+2025,2025-02-27,waived,Liam Robbins,robbili01,MIL,,The Milwaukee Bucks waived Liam Robbins .,1641857
+2025,2025-02-28,waived,P.J. Tucker,tuckepj01,TOR,,The Toronto Raptors waived P.J. Tucker .,200782
+2025,2025-03-01,waived,Jalen Crutcher,crutcja01,NOP,,The New Orleans Pelicans waived Jalen Crutcher .,1630622
+2025,2025-03-01,waived,Kai Jones,joneska01,LAC,,The Los Angeles Clippers waived Kai Jones .,1630539
+2025,2025-03-01,waived,David Roddy,roddyda01,PHI,,The Philadelphia 76ers waived David Roddy .,1631223
+2025,2025-03-01,waived,Matt Ryan,ryanma01,NYK,,The New York Knicks waived Matt Ryan .,1630346
+2025,2025-03-01,waived,JT Thor,thorjt01,CLE,,The Cleveland Cavaliers waived JT Thor .,1630550
+2025,2025-03-01,waived,Jacob Toppin,toppija01,NYK,,The New York Knicks waived Jacob Toppin .,1631210
+2025,2025-03-01,waived,MarJon Beauchamp,beaucma01,LAC,,The Los Angeles Clippers waived MarJon Beauchamp .,1630699
+2025,2025-03-02,waived,Anton Watson,watsoan02,BOS,,The Boston Celtics waived Anton Watson .,1641817
+2025,2025-03-02,waived,Kylor Kelley,kelleky01,DAL,,The Dallas Mavericks waived Kylor Kelley .,1630283
+2025,2025-03-02,waived,Cody Zeller,zelleco01,HOU,,The Houston Rockets waived Cody Zeller .,203469
+2025,2025-03-03,claimed,JT Thor,thorjt01,CLE,WAS,The Washington Wizards claimed JT Thor on waivers from the Cleveland Cavaliers .,1630550
+2025,2025-03-04,waived,Kendall Brown,brownke03,BRK,,The Brooklyn Nets waived Kendall Brown .,1631112
+2025,2025-03-04,waived,Kevon Harris,harrike01,ATL,,The Atlanta Hawks waived Kevon Harris .,1630284
+2025,2025-03-04,claimed,Anton Watson,watsoan02,BOS,NYK,The New York Knicks claimed Anton Watson on waivers from the Boston Celtics .,1641817
+2025,2025-03-27,waived,Cam Reddish,reddica01,LAL,,The Los Angeles Lakers waived Cam Reddish .,1629629
+2025,2025-04-10,waived,Orlando Robinson,robinor01,,,The waived Orlando Robinson .,1631115
+2025,2025-04-10,waived,Cole Swider,swideco01,TOR,,The Toronto Raptors waived Cole Swider .,1631306
+2025,2025-06-27,waived,Maxwell Lewis,lewisma05,BRK,,The Brooklyn Nets waived Maxwell Lewis .,1641721
+2025,2025-06-28,waived,Colby Jones,jonesco02,OKC,,The Oklahoma City Thunder waived Colby Jones .,1641732
+2025,2025-06-29,waived,Anthony Gill,gillan01,WAS,,The Washington Wizards waived Anthony Gill .,1630264
+2025,2025-06-29,waived,Deandre Ayton,aytonde01,POR,,The Portland Trail Blazers waived Deandre Ayton .,1629028
+2025,2025-06-30,waived,Johnny Juzang,juzanjo01,UTA,,The Utah Jazz waived Johnny Juzang .,1630548
+2025,2025-06-30,waived,Cody Martin,martico01,PHO,,The Phoenix Suns waived Cody Martin .,1628998
+2026,2025-07-01,waived,Jared Rhoden,rhodeja01,TOR,,The Toronto Raptors waived Jared Rhoden .,1631197
+2026,2025-07-01,waived,Jordan Clarkson,clarkjo01,UTA,,The Utah Jazz waived Jordan Clarkson .,203903
+2026,2025-07-01,waived,Drew Eubanks,eubandr01,LAC,,The Los Angeles Clippers waived Drew Eubanks .,1629234
+2026,2025-07-02,waived,Chris Livingston,livinch01,MIL,,The Milwaukee Bucks waived Chris Livingston .,1641753
+2026,2025-07-03,waived,Antonio Reeves,reevean01,NOP,,The New Orleans Pelicans waived Antonio Reeves .,1641810
+2026,2025-07-03,waived,Jock Landale,landajo01,HOU,,The Houston Rockets waived Jock Landale .,1629111
+2026,2025-07-06,waived,Daeqwon Plowden,plowdda01,PHO,,The Phoenix Suns waived Daeqwon Plowden .,1631342
+2026,2025-07-06,waived,Vasilije Micić,micicva01,MIL,,The Milwaukee Bucks waived Vasilije Micić .,203995
+2026,2025-07-06,waived,Damian Lillard,lillada01,MIL,,The Milwaukee Bucks waived Damian Lillard .,203081
+2026,2025-07-06,waived,David Roddy,roddyda01,ATL,,The Atlanta Hawks waived David Roddy .,1631223
+2026,2025-07-08,waived,Jordan Miller,millejo02,LAC,,The Los Angeles Clippers waived Jordan Miller .,1641757
+2026,2025-07-09,waived,Alex Reese,reeseal01,PHI,,The Philadelphia 76ers waived Alex Reese .,1642024
+2026,2025-07-09,waived,Seth Lundy,lundyse01,LAC,,The Los Angeles Clippers waived Seth Lundy .,1641754
+2026,2025-07-12,waived,Cole Anthony,anthoco01,MEM,,The Memphis Grizzlies waived Cole Anthony .,1630175
+2026,2025-07-13,waived,Nate Williams Jr.,willije02,HOU,,The Houston Rockets waived Nate Williams Jr. .,1631466
+2026,2025-07-14,waived,Richaun Holmes,holmeri01,WAS,,The Washington Wizards waived Richaun Holmes .,1626158
+2026,2025-07-15,waived,Josh Okogie,okogijo01,CHO,,The Charlotte Hornets waived Josh Okogie .,1629006
+2026,2025-07-16,waived,Bradley Beal,bealbr01,PHO,,The Phoenix Suns waived Bradley Beal .,203078
+2026,2025-07-19,waived,Jahmir Young,youngja05,CHI,,The Chicago Bulls waived Jahmir Young .,1642443
+2026,2025-07-19,waived,Blake Wesley,weslebl01,WAS,,The Washington Wizards waived Blake Wesley .,1631104
+2026,2025-07-20,waived,Shake Milton,miltosh01,LAL,,The Los Angeles Lakers waived Shake Milton .,1629003
+2026,2025-07-20,waived,Marcus Smart,smartma01,WAS,,The Washington Wizards waived Marcus Smart .,203935
+2026,2025-07-20,waived,Zyon Pullin,pullizy01,MEM,,The Memphis Grizzlies waived Zyon Pullin .,1642389
+2026,2025-07-20,waived,Jordan Goodwin,goodwjo01,LAL,,The Los Angeles Lakers waived Jordan Goodwin .,1630692
+2026,2025-07-21,waived,Trey Jemison,jemistr01,LAL,,The Los Angeles Lakers waived Trey Jemison .,1641998
+2026,2025-07-22,waived,Ethan Thompson,thompet01,ORL,,The Orlando Magic waived Ethan Thompson .,1630679
+2026,2025-07-23,claimed,Jordan Goodwin,goodwjo01,LAL,PHO,The Phoenix Suns claimed Jordan Goodwin on waivers from the Los Angeles Lakers .,1630692
+2026,2025-07-24,waived,Jaden Springer,sprinja01,UTA,,The Utah Jazz waived Jaden Springer .,1630531
+2026,2025-07-24,waived,Lester Quinones,quinole01,NOP,,The New Orleans Pelicans waived Lester Quinones .,1631311
+2026,2025-07-24,waived,Ron Harper,harpero02,DET,,The Detroit Pistons waived Ron Harper .,1631199
+2026,2025-07-24,waived,JD Davison,davisjd01,BOS,,The Boston Celtics waived JD Davison .,1631120
+2026,2025-07-24,waived,Damion Baugh,baughda01,CHO,,The Charlotte Hornets waived Damion Baugh .,1641878
+2026,2025-07-25,waived,Ricky Council IV,councri01,PHI,,The Philadelphia 76ers waived Ricky Council IV .,1641741
+2026,2025-07-28,waived,Colin Castleton,castlco01,TOR,,The Toronto Raptors waived Colin Castleton .,1630658
+2026,2025-07-28,waived,Patrick Baldwin Jr.,baldwpa01,LAC,,The Los Angeles Clippers waived Patrick Baldwin Jr. .,1631116
+2026,2025-08-04,waived,Jaylen Martin,martija02,WAS,,The Washington Wizards waived Jaylen Martin .,1641798
+2026,2025-08-10,waived,Miles Norris,norrimi01,BOS,,The Boston Celtics waived Miles Norris .,1641936
+2026,2025-08-16,waived,Jesse Edwards,edwarje01,MIN,,The Minnesota Timberwolves waived Jesse Edwards .,1642399
+2026,2025-08-29,waived,Tosan Evbuomwan,evbuoto01,BRK,,The Brooklyn Nets waived Tosan Evbuomwan .,1641787
+2026,2025-08-29,waived,Olivier-Maxence Prosper,prospol01,DAL,,The Dallas Mavericks waived Olivier-Maxence Prosper .,1641765
+2026,2025-09-04,waived,Dwight Murray Jr.,murradw01,ATL,,The Atlanta Hawks waived Dwight Murray Jr. .,
+2026,2025-09-04,waived,Javan Johnson,johnsja07,ATL,,The Atlanta Hawks waived Javan Johnson .,
+2026,2025-09-05,waived,Alex Schumacher,schumal01,PHO,,The Phoenix Suns waived Alex Schumacher .,
+2026,2025-09-09,waived,Jaden Shackelford,shackja01,PHO,,The Phoenix Suns waived Jaden Shackelford .,
+2026,2025-09-09,waived,Quincy Guerrier,guerrqu01,TOR,,The Toronto Raptors waived Quincy Guerrier .,
+2026,2025-09-10,waived,Terence Davis,daviste02,SAC,,The Sacramento Kings waived Terence Davis .,1629056
+2026,2025-09-10,waived,Tyreke Key,keyty01,TOR,,The Toronto Raptors waived Tyreke Key .,
+2026,2025-09-11,waived,Jarkel Joiner,joineja01,TOR,,The Toronto Raptors waived Jarkel Joiner .,
+2026,2025-09-12,waived,Osayi Osifo,osifoos01,SAS,,The San Antonio Spurs waived Osayi Osifo .,
+2026,2025-09-15,waived,Isaiah Miller,milleis01,SAS,,The San Antonio Spurs waived Isaiah Miller .,
+2026,2025-09-15,waived,Bryson Warren,warrebr01,NYK,,The New York Knicks waived Bryson Warren .,
+2026,2025-09-15,waived,Dink Pate,patedi01,NYK,,The New York Knicks waived Dink Pate .,
+2026,2025-09-16,waived,Jalon Moore,mooreja05,NOP,,The New Orleans Pelicans waived Jalon Moore .,
+2026,2025-09-16,waived,Johnny O'Neil,oneiljo01,NOP,,The New Orleans Pelicans waived Johnny O'Neil .,
+2026,2025-09-16,waived,David Muoka,muokada01,BRK,,The Brooklyn Nets waived David Muoka .,
+2026,2025-09-17,waived,Keon Johnson,johnske07,BRK,,The Brooklyn Nets waived Keon Johnson .,1630553
+2026,2025-09-18,waived,Nojel Eastern,easteno01,MIN,,The Minnesota Timberwolves waived Nojel Eastern .,
+2026,2025-09-18,waived,DaQuan Jeffries,jeffrda01,CHO,,The Charlotte Hornets waived DaQuan Jeffries .,1629610
+2026,2025-09-18,waived,John Ukomadu,ukomajo01,DET,,The Detroit Pistons waived John Ukomadu .,
+2026,2025-09-19,waived,Dane Goodwin,goodwda02,DEN,,The Denver Nuggets waived Dane Goodwin .,
+2026,2025-09-19,waived,Dre Davis,davisdr01,BRK,,The Brooklyn Nets waived Dre Davis .,
+2026,2025-09-19,waived,Keyontae Johnson,johnske08,CHO,,The Charlotte Hornets waived Keyontae Johnson .,1641749
+2026,2025-09-20,waived,Hayden Gray,grayha01,BOS,,The Boston Celtics waived Hayden Gray .,1643060
+2026,2025-09-20,waived,Yuri Collins,colliyu01,BRK,,The Brooklyn Nets waived Yuri Collins .,1641879
+2026,2025-09-22,waived,Marcus Garrett,garrema01,CHO,,The Charlotte Hornets waived Marcus Garrett .,1630585
+2026,2025-09-22,waived,Brandon Slater,slatebr01,CHO,,The Charlotte Hornets waived Brandon Slater .,
+2026,2025-09-23,waived,KJ Martin,martike04,UTA,,The Utah Jazz waived KJ Martin .,1630231
+2026,2025-09-23,waived,Jaylen Martin,martija02,PHI,,The Philadelphia 76ers waived Jaylen Martin .,1641798
+2026,2025-09-23,waived,RJ Felton,feltorj01,IND,,The Indiana Pacers waived RJ Felton .,
+2026,2025-09-23,waived,Steven Ashworth,ashwost01,IND,,The Indiana Pacers waived Steven Ashworth .,
+2026,2025-09-23,waived,DJ Rodman,rodmadj01,CHO,,The Charlotte Hornets waived DJ Rodman .,
+2026,2025-09-24,waived,CJ Fulton,fultocj01,MIN,,The Minnesota Timberwolves waived CJ Fulton .,
+2026,2025-09-24,waived,Quincy Olivari,olivaqu01,DET,,The Detroit Pistons waived Quincy Olivari .,1642439
+2026,2025-09-24,waived,D'Moi Hodge,hodgedm01,DAL,,The Dallas Mavericks waived D'Moi Hodge .,1641793
+2026,2025-09-24,waived,Terrell Brown,brownte02,CHO,,The Charlotte Hornets waived Terrell Brown .,
+2026,2025-09-24,waived,Jon Elmore,elmorjo01,SAC,,The Sacramento Kings waived Jon Elmore .,
+2026,2025-09-25,waived,Gabe Madsen,madsega01,MIA,,The Miami Heat waived Gabe Madsen .,
+2026,2025-09-25,waived,Wooga Poplar,poplawo01,CHI,,The Chicago Bulls waived Wooga Poplar .,
+2026,2025-09-25,waived,Nick Smith,smithni01,CHO,,The Charlotte Hornets waived Nick Smith .,1641733
+2026,2025-09-25,waived,Alex Reese,reeseal01,POR,,The Portland Trail Blazers waived Alex Reese .,1642024
+2026,2025-09-25,waived,Blake Hinson,hinsobl01,POR,,The Portland Trail Blazers waived Blake Hinson .,1642396
+2026,2025-09-25,waived,Arthur Kaluma,kalumar01,LAL,,The Los Angeles Lakers waived Arthur Kaluma .,
+2026,2025-09-25,waived,Zach Freemantle,freemza01,LAC,,The Los Angeles Clippers waived Zach Freemantle .,
+2026,2025-09-26,waived,Caleb Grill,grillca01,CHI,,The Chicago Bulls waived Caleb Grill .,
+2026,2025-09-26,waived,Warith Alatishe,alatiwa01,CLE,,The Cleveland Cavaliers waived Warith Alatishe .,
+2026,2025-09-26,waived,Jax Robinson,robinja05,CLE,,The Cleveland Cavaliers waived Jax Robinson .,
+2026,2025-09-26,waived,Justyn Hamilton,hamilju03,DEN,,The Denver Nuggets waived Justyn Hamilton .,
+2026,2025-09-26,waived,Javante McCoy,mccoyja01,DEN,,The Denver Nuggets waived Javante McCoy .,1631322
+2026,2025-09-26,waived,Samson Johnson,johnssa01,IND,,The Indiana Pacers waived Samson Johnson .,
+2026,2025-09-26,waived,Taylor Funk,funkta01,LAC,,The Los Angeles Clippers waived Taylor Funk .,
+2026,2025-09-26,waived,TyTy Washington Jr.,washity02,LAC,,The Los Angeles Clippers waived TyTy Washington Jr. .,1631102
+2026,2025-09-26,waived,Nate Santos,santona01,MIN,,The Minnesota Timberwolves waived Nate Santos .,
+2026,2025-09-26,waived,Tyson Degenhart,degenty01,TOR,,The Toronto Raptors waived Tyson Degenhart .,
+2026,2025-09-26,waived,LaMont Butler,butlela02,ATL,,The Atlanta Hawks waived LaMont Butler .,
+2026,2025-09-26,waived,Kobe Johnson,johnsko01,ATL,,The Atlanta Hawks waived Kobe Johnson .,
+2026,2025-09-26,waived,Malik Williams,willima11,ATL,,The Atlanta Hawks waived Malik Williams .,1642013
+2026,2025-09-27,waived,Igor Milicic,milicig01,PHI,,The Philadelphia 76ers waived Igor Milicic .,
+2026,2025-09-27,waived,Jaylen Sims,simsja01,CHO,,The Charlotte Hornets waived Jaylen Sims .,1631301
+2026,2025-09-27,waived,Isaih Moore,mooreis01,CHO,,The Charlotte Hornets waived Isaih Moore .,
+2026,2025-09-27,waived,Jarron Cumberland,cumbeja01,LAL,,The Los Angeles Lakers waived Jarron Cumberland .,1629600
+2026,2025-09-28,waived,Jaylin Williams,willija08,SAC,,The Sacramento Kings waived Jaylin Williams .,1631119
+2026,2025-09-28,waived,Jameer Nelson Jr.,nelsoja02,SAC,,The Sacramento Kings waived Jameer Nelson Jr. .,
+2026,2025-09-28,waived,Marcus Bagley,baglema02,PHI,,The Philadelphia 76ers waived Marcus Bagley .,1630542
+2026,2025-09-28,waived,Kylor Kelley,kelleky01,LAL,,The Los Angeles Lakers waived Kylor Kelley .,1630283
+2026,2025-09-28,waived,Tevian Jones,joneste02,LAL,,The Los Angeles Lakers waived Tevian Jones .,
+2026,2025-09-28,waived,Eric Dixon,dixoner01,LAL,,The Los Angeles Lakers waived Eric Dixon .,
+2026,2025-09-29,waived,Ja'Vier Francis,francja01,GSW,,The Golden State Warriors waived Ja'Vier Francis .,
+2026,2025-09-29,waived,Chance McMillian,mcmilch02,GSW,,The Golden State Warriors waived Chance McMillian .,
+2026,2025-09-29,waived,Jacksen Moni,monija01,GSW,,The Golden State Warriors waived Jacksen Moni .,
+2026,2025-09-30,waived,Keshon Gilbert,gilbeke01,WAS,,The Washington Wizards waived Keshon Gilbert .,1642933
+2026,2025-09-30,waived,R.J. Nembhard,nembhrj01,CHI,,The Chicago Bulls waived R.J. Nembhard .,1630612
+2026,2025-10-02,waived,Jonathan Pierre,pierrjo01,WAS,,The Washington Wizards waived Jonathan Pierre .,
+2026,2025-10-05,waived,Akoldah Gak,gakak01,WAS,,The Washington Wizards waived Akoldah Gak .,
+2026,2025-10-05,waived,Justin Minaya,minayju01,ORL,,The Orlando Magic waived Justin Minaya .,1631303
+2026,2025-10-06,waived,Matthew Murrell,murrema01,UTA,,The Utah Jazz waived Matthew Murrell .,
+2026,2025-10-06,waived,Steven Crowl,crowlst01,UTA,,The Utah Jazz waived Steven Crowl .,
+2026,2025-10-06,waived,Johnell Davis,davisjo08,ORL,,The Orlando Magic waived Johnell Davis .,
+2026,2025-10-06,waived,Jalen McDaniels,mcdanja01,NOP,,The New Orleans Pelicans waived Jalen McDaniels .,1629667
+2026,2025-10-06,waived,Garrison Brooks,brookga01,NOP,,The New Orleans Pelicans waived Garrison Brooks .,
+2026,2025-10-07,waived,Sean Pedulla,pedulse01,POR,,The Portland Trail Blazers waived Sean Pedulla .,1642951
+2026,2025-10-07,waived,Liam Robbins,robbili01,POR,,The Portland Trail Blazers waived Liam Robbins .,1641857
+2026,2025-10-07,waived,Andrew Carr,carran02,POR,,The Portland Trail Blazers waived Andrew Carr .,
+2026,2025-10-07,waived,MarJon Beauchamp,beaucma01,POR,,The Portland Trail Blazers waived MarJon Beauchamp .,1630699
+2026,2025-10-07,waived,Matthew Cleveland,clevema01,DAL,,The Dallas Mavericks waived Matthew Cleveland .,
+2026,2025-10-07,waived,DJ Rodman,rodmadj01,CHO,,The Charlotte Hornets waived DJ Rodman .,
+2026,2025-10-08,waived,Kevin Knox,knoxke01,CHI,,The Chicago Bulls waived Kevin Knox .,1628995
+2026,2025-10-08,waived,Feron Hunt,huntfe01,DET,,The Detroit Pistons waived Feron Hunt .,1630624
+2026,2025-10-08,waived,D.J. Carton,cartodj01,NOP,,The New Orleans Pelicans waived D.J. Carton .,1630618
+2026,2025-10-08,waived,Trhae Mitchell,mitchtr01,NOP,,The New Orleans Pelicans waived Trhae Mitchell .,
+2026,2025-10-09,waived,Dexter Dennis,dennide01,SAC,,The Sacramento Kings waived Dexter Dennis .,1641926
+2026,2025-10-09,waived,Delon Wright,wrighde01,IND,,The Indiana Pacers waived Delon Wright .,1626153
+2026,2025-10-09,waived,Coleman Hawkins,hawkico03,DEN,,The Denver Nuggets waived Coleman Hawkins .,
+2026,2025-10-09,waived,Terrence Hargrove Jr.,hargrte01,DEN,,The Denver Nuggets waived Terrence Hargrove Jr. .,
+2026,2025-10-09,waived,Trevor Keels,keelstr01,MIA,,The Miami Heat waived Trevor Keels .,1631211
+2026,2025-10-11,waived,Jaden Akins,akinsja01,DET,,The Detroit Pistons waived Jaden Akins .,
+2026,2025-10-12,waived,Jazian Gortman,gortmja01,OKC,,The Oklahoma City Thunder waived Jazian Gortman .,1641789
+2026,2025-10-12,waived,Daniel Batcho,batchda01,SAC,,The Sacramento Kings waived Daniel Batcho .,
+2026,2025-10-12,waived,Mitch Mascari,mascami01,SAC,,The Sacramento Kings waived Mitch Mascari .,
+2026,2025-10-12,waived,Skal Labissiere,labissk01,WAS,,The Washington Wizards waived Skal Labissiere .,1627746
+2026,2025-10-12,waived,Leaky Black,blackle01,WAS,,The Washington Wizards waived Leaky Black .,1641778
+2026,2025-10-13,waived,Alex Morales,moralal01,ORL,,The Orlando Magic waived Alex Morales .,1631457
+2026,2025-10-13,waived,Jalen Crutcher,crutcja01,ORL,,The Orlando Magic waived Jalen Crutcher .,1630622
+2026,2025-10-13,waived,Josh Oduro,odurojo01,NOP,,The New Orleans Pelicans waived Josh Oduro .,1642490
+2026,2025-10-13,waived,Chase Hunter,huntech03,NOP,,The New Orleans Pelicans waived Chase Hunter .,
+2026,2025-10-13,waived,John Poulakidas,poulajo01,LAC,,The Los Angeles Clippers waived John Poulakidas .,1642967
+2026,2025-10-13,waived,Chaney Johnson,johnsch06,CLE,,The Cleveland Cavaliers waived Chaney Johnson .,1643052
+2026,2025-10-13,waived,Miller Kopp,koppmi01,CLE,,The Cleveland Cavaliers waived Miller Kopp .,
+2026,2025-10-13,waived,Dariq Whitehead,whiteda01,BRK,,The Brooklyn Nets waived Dariq Whitehead .,1641727
+2026,2025-10-13,waived,Drew Timme,timmedr01,BRK,,The Brooklyn Nets waived Drew Timme .,1631166
+2026,2025-10-13,waived,Viktor Lakhin,lakhivi01,OKC,,The Oklahoma City Thunder waived Viktor Lakhin .,
+2026,2025-10-13,waived,Cormac Ryan,ryanco01,MIL,,The Milwaukee Bucks waived Cormac Ryan .,1642504
+2026,2025-10-13,waived,Jamaree Bouyea,bouyeja01,MIL,,The Milwaukee Bucks waived Jamaree Bouyea .,1631123
+2026,2025-10-13,waived,Tyler Burton,burtoty01,MEM,,The Memphis Grizzlies waived Tyler Burton .,1631174
+2026,2025-10-13,waived,Mouhamadou Gueye,gueyemo01,CHI,,The Chicago Bulls waived Mouhamadou Gueye .,1631338
+2026,2025-10-14,waived,Emoni Bates,batesem01,PHI,,The Philadelphia 76ers waived Emoni Bates .,1641734
+2026,2025-10-14,waived,M.J. Walker,walkemj01,ATL,,The Atlanta Hawks waived M.J. Walker .,1630640
+2026,2025-10-14,waived,Trentyn Flowers,flowetr01,LAC,,The Los Angeles Clippers waived Trentyn Flowers .,1642280
+2026,2025-10-14,waived,Terry Roberts,roberte02,BRK,,The Brooklyn Nets waived Terry Roberts .,
+2026,2025-10-14,waived,Cameron McGriff,mcgrica01,UTA,,The Utah Jazz waived Cameron McGriff .,1630787
+2026,2025-10-14,waived,Max Abmas,abmasma01,UTA,,The Utah Jazz waived Max Abmas .,
+2026,2025-10-14,waived,Payton Sandfort,sandfpa01,OKC,,The Oklahoma City Thunder waived Payton Sandfort .,1642362
+2026,2025-10-14,waived,Gabe Madsen,madsega01,MIA,,The Miami Heat waived Gabe Madsen .,
+2026,2025-10-14,waived,Tre Scott,scotttr01,BRK,,The Brooklyn Nets waived Tre Scott .,1630286
+2026,2025-10-14,waived,Ibou Badji,badjiib01,CHO,,The Charlotte Hornets waived Ibou Badji .,1630641
+2026,2025-10-15,waived,Tyrese Samuel,samuety01,PHO,,The Phoenix Suns waived Tyrese Samuel .,
+2026,2025-10-15,waived,Damion Baugh,baughda01,PHO,,The Phoenix Suns waived Damion Baugh .,1641878
+2026,2025-10-15,waived,Buddy Boeheim,boehebu01,OKC,,The Oklahoma City Thunder waived Buddy Boeheim .,1631205
+2026,2025-10-15,waived,Taevion Kinsey,kinseta02,GSW,,The Golden State Warriors waived Taevion Kinsey .,
+2026,2025-10-15,waived,Marques Bolden,boldema01,GSW,,The Golden State Warriors waived Marques Bolden .,1629716
+2026,2025-10-15,waived,James Akinjo,akinjja01,DEN,,The Denver Nuggets waived James Akinjo .,
+2026,2025-10-15,waived,Norchad Omier,omierno01,CLE,,The Cleveland Cavaliers waived Norchad Omier .,1641807
+2026,2025-10-15,waived,Killian Hayes,hayeski01,CLE,,The Cleveland Cavaliers waived Killian Hayes .,1630165
+2026,2025-10-15,waived,Tristan Enaruna,enarutr01,CLE,,The Cleveland Cavaliers waived Tristan Enaruna .,1642400
+2026,2025-10-15,waived,Fanbo Zeng,zengfa01,BRK,,The Brooklyn Nets waived Fanbo Zeng .,
+2026,2025-10-15,waived,Malachi Smith,smithma02,BRK,,The Brooklyn Nets waived Malachi Smith .,1641869
+2026,2025-10-15,waived,RJ Luis,luisrj01,BOS,,The Boston Celtics waived RJ Luis .,1642961
+2026,2025-10-15,waived,Deivon Smith,smithde04,ATL,,The Atlanta Hawks waived Deivon Smith .,
+2026,2025-10-16,waived,Olivier Sarr,sarrol01,TOR,,The Toronto Raptors waived Olivier Sarr .,1630846
+2026,2025-10-16,waived,David Roddy,roddyda01,TOR,,The Toronto Raptors waived David Roddy .,1631223
+2026,2025-10-16,waived,Jared Rhoden,rhodeja01,TOR,,The Toronto Raptors waived Jared Rhoden .,1631197
+2026,2025-10-16,waived,A.J. Lawson,lawsoaj01,TOR,,The Toronto Raptors waived A.J. Lawson .,1630639
+2026,2025-10-16,waived,Ulrich Chomche,chomcul01,TOR,,The Toronto Raptors waived Ulrich Chomche .,1642279
+2026,2025-10-16,waived,DaQuan Jeffries,jeffrda01,SAC,,The Sacramento Kings waived DaQuan Jeffries .,1629610
+2026,2025-10-16,waived,Erik Reynolds II,reynoer01,OKC,,The Oklahoma City Thunder waived Erik Reynolds II .,
+2026,2025-10-16,waived,Chris Livingston,livinch01,MIL,,The Milwaukee Bucks waived Chris Livingston .,1641753
+2026,2025-10-16,waived,Stevie Thompson,thompst02,MIL,,The Milwaukee Bucks waived Stevie Thompson .,
+2026,2025-10-16,waived,John Butler,butlejo01,MIL,,The Milwaukee Bucks waived John Butler .,1631219
+2026,2025-10-16,waived,Steve Settle,settlst01,MIA,,The Miami Heat waived Steve Settle .,
+2026,2025-10-16,waived,Charlie Brown Jr.,brownch02,MEM,,The Memphis Grizzlies waived Charlie Brown Jr. .,1629718
+2026,2025-10-16,waived,Darius Brown II,brownda04,CLE,,The Cleveland Cavaliers waived Darius Brown II .,1642468
+2026,2025-10-16,waived,Spencer Dinwiddie,dinwisp01,CHO,,The Charlotte Hornets waived Spencer Dinwiddie .,203915
+2026,2025-10-16,waived,Jonas Aidoo,aidoojo01,CHO,,The Charlotte Hornets waived Jonas Aidoo .,
+2026,2025-10-16,waived,Wendell Moore Jr.,moorewe01,BOS,,The Boston Celtics waived Wendell Moore Jr. .,1631111
+2026,2025-10-16,waived,Kendall Brown,brownke03,BOS,,The Boston Celtics waived Kendall Brown .,1631112
+2026,2025-10-16,waived,Jalen Bridges,bridgja01,BOS,,The Boston Celtics waived Jalen Bridges .,1641779
+2026,2025-10-16,waived,Ibrahima Diallo,diallib01,NYK,,The New York Knicks waived Ibrahima Diallo .,
+2026,2025-10-16,waived,Romeo Langford,langfro01,NYK,,The New York Knicks waived Romeo Langford .,1629641
+2026,2025-10-16,waived,Adama-Alpha Bal,balad01,NYK,,The New York Knicks waived Adama-Alpha Bal .,1642380
+2026,2025-10-16,waived,Isaiah Roby,robyis01,NYK,,The New York Knicks waived Isaiah Roby .,1629676
+2026,2025-10-16,waived,Malcolm Brogdon,brogdma01,NYK,,The New York Knicks waived Malcolm Brogdon .,1627763
+2026,2025-10-17,waived,Julian Reese,reeseju01,TOR,,The Toronto Raptors waived Julian Reese .,1642882
+2026,2025-10-17,waived,David Duke Jr.,dukeda01,PHO,,The Phoenix Suns waived David Duke Jr. .,1630561
+2026,2025-10-17,waived,Jared Butler,butleja02,PHO,,The Phoenix Suns waived Jared Butler .,1630215
+2026,2025-10-17,waived,Jalen Slawson,slawsja01,IND,,The Indiana Pacers waived Jalen Slawson .,1641771
+2026,2025-10-17,waived,Gabe McGlothan,mcgloga01,IND,,The Indiana Pacers waived Gabe McGlothan .,1642440
+2026,2025-10-17,waived,Yuki Kawamura,kawamyu01,CHI,,The Chicago Bulls waived Yuki Kawamura .,1642530
+2026,2025-10-17,waived,Sean East II,eastse01,UTA,,The Utah Jazz waived Sean East II .,
+2026,2025-10-17,waived,Pedro Bradshaw,bradspe01,UTA,,The Utah Jazz waived Pedro Bradshaw .,
+2026,2025-10-17,waived,Mo Bamba,bambamo01,UTA,,The Utah Jazz waived Mo Bamba .,1628964
+2026,2025-10-17,waived,Javonte Cooke,cookeja01,POR,,The Portland Trail Blazers waived Javonte Cooke .,1631451
+2026,2025-10-17,waived,Cameron Brown,brownca05,OKC,,The Oklahoma City Thunder waived Cameron Brown .,
+2026,2025-10-17,waived,Jeremiah Tilmon,tilmoje01,MIL,,The Milwaukee Bucks waived Jeremiah Tilmon .,
+2026,2025-10-17,waived,Johnny Davis,davisjo06,MIL,,The Milwaukee Bucks waived Johnny Davis .,1631098
+2026,2025-10-17,waived,Caleb McConnell,mcconca01,HOU,,The Houston Rockets waived Caleb McConnell .,
+2026,2025-10-17,waived,Daishen Nix,nixda01,HOU,,The Houston Rockets waived Daishen Nix .,1630227
+2026,2025-10-17,waived,Brice Williams,willibr05,DET,,The Detroit Pistons waived Brice Williams .,
+2026,2025-10-17,waived,Dawson Garcia,garcida01,DET,,The Detroit Pistons waived Dawson Garcia .,
+2026,2025-10-17,waived,Charles Bediako,bediach01,DET,,The Detroit Pistons waived Charles Bediako .,1641777
+2026,2025-10-17,waived,Jeremiah Robinson-Earl,robinje02,DAL,,The Dallas Mavericks waived Jeremiah Robinson-Earl .,1630526
+2026,2025-10-17,waived,Dennis Smith,smithde03,DAL,,The Dallas Mavericks waived Dennis Smith .,1628372
+2026,2025-10-17,waived,Dalano Banton,bantoda01,DAL,,The Dallas Mavericks waived Dalano Banton .,1630625
+2026,2025-10-17,waived,Mac McClung,mccluma01,CHI,,The Chicago Bulls waived Mac McClung .,1630644
+2026,2025-10-18,waived,DeAndre Williams,willide08,PHI,,The Philadelphia 76ers waived DeAndre Williams .,
+2026,2025-10-18,waived,Alondes Williams,willial06,WAS,,The Washington Wizards waived Alondes Williams .,1631214
+2026,2025-10-18,waived,Kadary Richmond,richmka01,WAS,,The Washington Wizards waived Kadary Richmond .,1642955
+2026,2025-10-18,waived,Stanley Umude,umudest01,SAS,,The San Antonio Spurs waived Stanley Umude .,1630649
+2026,2025-10-18,waived,Micah Potter,pottemi01,SAS,,The San Antonio Spurs waived Micah Potter .,1630695
+2026,2025-10-18,waived,Terence Davis,daviste02,SAC,,The Sacramento Kings waived Terence Davis .,1629056
+2026,2025-10-18,waived,Sean McDermott,mcderse01,PHO,,The Phoenix Suns waived Sean McDermott .,1630253
+2026,2025-10-18,waived,Nathan Mariano,mariana01,PHO,,The Phoenix Suns waived Nathan Mariano .,
+2026,2025-10-18,waived,Saint Thomas,thomasa03,PHI,,The Philadelphia 76ers waived Saint Thomas .,
+2026,2025-10-18,waived,Malcolm Hill,hillma01,PHI,,The Philadelphia 76ers waived Malcolm Hill .,1630792
+2026,2025-10-18,waived,Kennedy Chandler,chandke01,PHI,,The Philadelphia 76ers waived Kennedy Chandler .,1631113
+2026,2025-10-18,waived,MarJon Beauchamp,beaucma01,PHI,,The Philadelphia 76ers waived MarJon Beauchamp .,1630699
+2026,2025-10-18,waived,Phillip Wheeler,wheelph02,ORL,,The Orlando Magic waived Phillip Wheeler .,1630762
+2026,2025-10-18,waived,Javonte Smart,smartja01,ORL,,The Orlando Magic waived Javonte Smart .,1630606
+2026,2025-10-18,waived,Lester Quinones,quinole01,ORL,,The Orlando Magic waived Lester Quinones .,1631311
+2026,2025-10-18,waived,Reece Beekman,beekmre01,ORL,,The Orlando Magic waived Reece Beekman .,1641736
+2026,2025-10-18,waived,Dariq Whitehead,whiteda01,OKC,,The Oklahoma City Thunder waived Dariq Whitehead .,1641727
+2026,2025-10-18,waived,Malevy Leons,leonsma01,OKC,,The Oklahoma City Thunder waived Malevy Leons .,1642502
+2026,2025-10-18,waived,Zack Austin,austiza01,OKC,,The Oklahoma City Thunder waived Zack Austin .,
+2026,2025-10-18,waived,Matt Ryan,ryanma01,NYK,,The New York Knicks waived Matt Ryan .,1630346
+2026,2025-10-18,waived,Alex Len,lenal01,NYK,,The New York Knicks waived Alex Len .,203458
+2026,2025-10-18,waived,Garrison Mathews,mathega01,NYK,,The New York Knicks waived Garrison Mathews .,1629726
+2026,2025-10-18,waived,Christian Shumate,shumach01,NOP,,The New Orleans Pelicans waived Christian Shumate .,
+2026,2025-10-18,waived,Zyon Pullin,pullizy01,MIN,,The Minnesota Timberwolves waived Zyon Pullin .,1642389
+2026,2025-10-18,waived,Tristen Newton,newtotr01,MIN,,The Minnesota Timberwolves waived Tristen Newton .,1641803
+2026,2025-10-18,waived,Alize Johnson,johnsal02,MIN,,The Minnesota Timberwolves waived Alize Johnson .,1628993
+2026,2025-10-18,waived,Jules Bernard,bernaju01,MIN,,The Minnesota Timberwolves waived Jules Bernard .,1631262
+2026,2025-10-18,waived,Ethan Thompson,thompet01,MIA,,The Miami Heat waived Ethan Thompson .,1630679
+2026,2025-10-18,waived,Bez Mbeng,mbengbe01,MIA,,The Miami Heat waived Bez Mbeng .,1643016
+2026,2025-10-18,waived,Dain Dainja,dainjda01,MIA,,The Miami Heat waived Dain Dainja .,
+2026,2025-10-18,waived,Precious Achiuwa,achiupr01,MIA,,The Miami Heat waived Precious Achiuwa .,1630173
+2026,2025-10-18,waived,Lawson Lovering,loverla01,MEM,,The Memphis Grizzlies waived Lawson Lovering .,1643133
+2026,2025-10-18,waived,Braxton Key,keybr01,MEM,,The Memphis Grizzlies waived Braxton Key .,1630296
+2026,2025-10-18,waived,Jeenathan Williams,willije02,LAL,,The Los Angeles Lakers waived Jeenathan Williams .,1631466
+2026,2025-10-18,waived,Anton Watson,watsoan02,LAL,,The Los Angeles Lakers waived Anton Watson .,1641817
+2026,2025-10-18,waived,Augustas Marčiulionis,marciau01,LAL,,The Los Angeles Lakers waived Augustas Marčiulionis .,
+2026,2025-10-18,waived,RJ Davis,davisrj01,LAL,,The Los Angeles Lakers waived RJ Davis .,
+2026,2025-10-18,waived,TyTy Washington Jr.,washity02,LAC,,The Los Angeles Clippers waived TyTy Washington Jr. .,1631102
+2026,2025-10-18,waived,Jason Preston,prestja01,LAC,,The Los Angeles Clippers waived Jason Preston .,1630554
+2026,2025-10-18,waived,Patrick Baldwin Jr.,baldwpa01,LAC,,The Los Angeles Clippers waived Patrick Baldwin Jr. .,1631116
+2026,2025-10-18,waived,Ray Spalding,spaldra01,IND,,The Indiana Pacers waived Ray Spalding .,1629034
+2026,2025-10-18,waived,Cameron Payne,payneca01,IND,,The Indiana Pacers waived Cameron Payne .,1626166
+2026,2025-10-18,waived,Kyle Guy,guyky01,IND,,The Indiana Pacers waived Kyle Guy .,1629657
+2026,2025-10-18,waived,Cameron Matthews,matthca01,HOU,,The Houston Rockets waived Cameron Matthews .,
+2026,2025-10-18,waived,Tyrese Hunter,huntety01,HOU,,The Houston Rockets waived Tyrese Hunter .,
+2026,2025-10-18,waived,Ricky Council IV,councri01,HOU,,The Houston Rockets waived Ricky Council IV .,1641741
+2026,2025-10-18,waived,Vernon Carey Jr.,careyve01,HOU,,The Houston Rockets waived Vernon Carey Jr. .,1630176
+2026,2025-10-18,waived,LJ Cryer,cryerlj01,GSW,,The Golden State Warriors waived LJ Cryer .,1643018
+2026,2025-10-18,waived,Seth Curry,curryse01,GSW,,The Golden State Warriors waived Seth Curry .,203552
+2026,2025-10-18,waived,Kessler Edwards,edwarke02,DEN,,The Denver Nuggets waived Kessler Edwards .,1630556
+2026,2025-10-18,waived,Moses Brown,brownmo01,DEN,,The Denver Nuggets waived Moses Brown .,1629650
+2026,2025-10-18,waived,Zhaire Smith,smithzh01,DAL,,The Dallas Mavericks waived Zhaire Smith .,1629015
+2026,2025-10-18,waived,Jamarion Sharp,sharpja01,DAL,,The Dallas Mavericks waived Jamarion Sharp .,
+2026,2025-10-18,waived,Matt Cross,crossma01,DAL,,The Dallas Mavericks waived Matt Cross .,
+2026,2025-10-18,waived,Zeke Mayo,mayoze01,CLE,,The Cleveland Cavaliers waived Zeke Mayo .,
+2026,2025-10-18,waived,Eric Dixon,dixoner01,CHO,,The Charlotte Hornets waived Eric Dixon .,
+2026,2025-10-18,waived,Grant Nelson,nelsogr02,BRK,,The Brooklyn Nets waived Grant Nelson .,1641761
+2026,2025-10-18,waived,Hunter Cattoor,cattohu01,BRK,,The Brooklyn Nets waived Hunter Cattoor .,
+2026,2025-10-18,waived,Hason Ward,wardha01,BOS,,The Boston Celtics waived Hason Ward .,
+2026,2025-10-18,waived,Aaron Scott,scottaa01,BOS,,The Boston Celtics waived Aaron Scott .,
+2026,2025-10-18,waived,RJ Luis,luisrj01,BOS,,The Boston Celtics waived RJ Luis .,1642961
+2026,2025-10-18,waived,LaMont Butler,butlela02,ATL,,The Atlanta Hawks waived LaMont Butler .,
+2026,2025-10-18,waived,Charles Bassey,bassech01,ATL,,The Atlanta Hawks waived Charles Bassey .,1629646
+2026,2025-10-18,waived,Jamaree Bouyea,bouyeja01,SAS,,The San Antonio Spurs waived Jamaree Bouyea .,1631123
+2026,2025-10-18,waived,James Banks,banksja02,SAS,,The San Antonio Spurs waived James Banks .,
+2026,2025-10-18,waived,Kyle Mangas,mangaky01,SAS,,The San Antonio Spurs waived Kyle Mangas .,
+2026,2025-10-18,waived,Adam Flagler,flaglad01,SAS,,The San Antonio Spurs waived Adam Flagler .,1641745
+2026,2025-10-18,waived,DeJon Jarreau,jarrede01,MEM,,The Memphis Grizzlies waived DeJon Jarreau .,1630610
+2026,2025-10-18,waived,Nate Hinton,hintona01,MEM,,The Memphis Grizzlies waived Nate Hinton .,1630207
+2026,2025-10-19,waived,Dillon Jones,jonesdi01,WAS,,The Washington Wizards waived Dillon Jones .,1641794
+2026,2025-10-19,waived,Kobe Bufkin,bufkiko01,BRK,,The Brooklyn Nets waived Kobe Bufkin .,1641723
+2026,2025-10-20,waived,Tyler Smith,smithty02,MIL,,The Milwaukee Bucks waived Tyler Smith .,1641890
+2026,2025-10-23,waived,Jaden Springer,sprinja01,NOP,,The New Orleans Pelicans waived Jaden Springer .,1630531
+2026,2025-10-28,waived,James Wiseman,wisemja01,IND,,The Indiana Pacers waived James Wiseman .,1630164
+2026,2025-11-04,waived,Isaac Jones,jonesis01,SAC,,The Sacramento Kings waived Isaac Jones .,1642403
+2026,2025-11-06,claimed,Isaac Jones,jonesis01,SAC,DET,The Detroit Pistons claimed Isaac Jones on waivers from the Sacramento Kings .,1642403
+2026,2025-11-07,waived,Mac McClung,mccluma01,IND,,The Indiana Pacers waived Mac McClung .,1630644
+2026,2025-11-10,waived,Colby Jones,jonesco02,DET,,The Detroit Pistons waived Colby Jones .,1641732
+2026,2025-11-16,waived,P.J. Hall,hallpj01,MEM,,The Memphis Grizzlies waived P.J. Hall .,1641790
+2026,2025-11-17,waived,CJ Huntley,huntlcj01,PHO,,The Phoenix Suns waived CJ Huntley .,1643047
+2026,2025-11-21,waived,Monte Morris,morrimo01,IND,,The Indiana Pacers waived Monte Morris .,1628420
+2026,2025-11-25,waived,Christian Koloko,kolokch01,LAL,,The Los Angeles Lakers waived Christian Koloko .,1631132
+2026,2025-11-30,waived,RayJ Dennis,dennira01,IND,,The Indiana Pacers waived RayJ Dennis .,1642484
+2026,2025-12-01,waived,Jackson Rowe,roweja01,GSW,,The Golden State Warriors waived Jackson Rowe .,1642050
+2026,2025-12-02,waived,Kevon Harris,harrike01,HOU,,The Houston Rockets waived Kevon Harris .,1630284
+2026,2025-12-04,waived,Jahmyl Telfort,telfoja01,LAC,,The Los Angeles Clippers waived Jahmyl Telfort .,1643141
+2026,2025-12-08,waived,Alex Toohey,tooheal01,GSW,,The Golden State Warriors waived Alex Toohey .,
+2026,2025-12-11,waived,Jeremiah Robinson-Earl,robinje02,IND,,The Indiana Pacers waived Jeremiah Robinson-Earl .,1630526
+2026,2025-12-12,waived,Riley Minix,minixri01,SAS,,The San Antonio Spurs waived Riley Minix .,1642434
+2026,2025-12-15,waived,Jacob Toppin,toppija01,ATL,,The Atlanta Hawks waived Jacob Toppin .,1631210
+2026,2025-12-20,waived,Gabe McGlothan,mcgloga01,IND,,The Indiana Pacers waived Gabe McGlothan .,1642440
+2026,2025-12-21,waived,Kyle Mangas,mangaky01,SAS,,The San Antonio Spurs waived Kyle Mangas .,
+2026,2025-12-24,waived,Drew Peterson,peterdr01,CHO,,The Charlotte Hornets waived Drew Peterson .,1641809
+2026,2025-12-24,waived,Hunter Sallis,sallihu01,PHI,,The Philadelphia 76ers waived Hunter Sallis .,1642282
+2026,2025-12-26,waived,Garrison Mathews,mathega01,IND,,The Indiana Pacers waived Garrison Mathews .,1629726
+2026,2025-12-26,waived,James Wiseman,wisemja01,IND,,The Indiana Pacers waived James Wiseman .,1630164
+2026,2025-12-27,waived,RayJ Dennis,dennira01,LAC,,The Los Angeles Clippers waived RayJ Dennis .,1642484
+2026,2025-12-31,waived,Eli N'Diaye,ndiayel01,ATL,,The Atlanta Hawks waived Eli N'Diaye .,1642947
+2026,2026-01-03,waived,Tyler Smith,smithty02,HOU,,The Houston Rockets waived Tyler Smith .,1641890
+2026,2026-01-05,waived,Tony Bradley,bradlto01,IND,,The Indiana Pacers waived Tony Bradley .,1628396
+2026,2026-01-06,waived,Trentyn Flowers,flowetr01,CHI,,The Chicago Bulls waived Trentyn Flowers .,1642280
+2026,2026-01-06,waived,Mo Bamba,bambamo01,TOR,,The Toronto Raptors waived Mo Bamba .,1628964
+2026,2026-01-07,waived,Tosan Evbuomwan,evbuoto01,NYK,,The New York Knicks waived Tosan Evbuomwan .,1641787
+2026,2026-01-07,waived,Mark Sears,searsma01,MIL,,The Milwaukee Bucks waived Mark Sears .,1641813
+2026,2026-01-07,waived,Malik Williams,willima11,ATL,,The Atlanta Hawks waived Malik Williams .,1642013
+2026,2026-01-27,waived,Chris Livingston,livinch01,CLE,,The Cleveland Cavaliers waived Chris Livingston .,1641753
+2026,2026-02-01,waived,Jevon Carter,carteje01,CHI,,The Chicago Bulls waived Jevon Carter .,1628975
+2026,2026-02-01,waived,Luke Travers,travelu01,CLE,,The Cleveland Cavaliers waived Luke Travers .,1631247
+2026,2026-02-03,waived,Isaac Jones,jonesis01,DET,,The Detroit Pistons waived Isaac Jones .,1642403
+2026,2026-02-04,waived,Mason Plumlee,plumlma01,OKC,,The Oklahoma City Thunder waived Mason Plumlee .,203486
+2026,2026-02-04,waived,Pat Connaughton,connapa01,CHO,,The Charlotte Hornets waived Pat Connaughton .,1626192
+2026,2026-02-05,waived,Duop Reath,reathdu01,ATL,,The Atlanta Hawks waived Duop Reath .,1641871
+2026,2026-02-05,waived,Haywood Highsmith,highsha01,BRK,,The Brooklyn Nets waived Haywood Highsmith .,1629312
+2026,2026-02-05,waived,Lonzo Ball,balllo01,UTA,,The Utah Jazz waived Lonzo Ball .,1628366
+2026,2026-02-05,waived,Mike Conley,conlemi01,CHO,,The Charlotte Hornets waived Mike Conley .,201144
+2026,2026-02-05,waived,Georges Niang,niangge01,MEM,,The Memphis Grizzlies waived Georges Niang .,1627777
+2026,2026-02-05,waived,Chris Boucher,bouchch01,UTA,,The Utah Jazz waived Chris Boucher .,1628449
+2026,2026-02-05,waived,N'Faly Dante,nfalyda01,ATL,,The Atlanta Hawks waived N'Faly Dante .,1642368
+2026,2026-02-05,waived,Cam Thomas,thomaca02,BRK,,The Brooklyn Nets waived Cam Thomas .,1630560
+2026,2026-02-05,waived,Tyrese Martin,martity01,BRK,,The Brooklyn Nets waived Tyrese Martin .,1631213
+2026,2026-02-05,waived,Hunter Tyson,tysonhu01,BRK,,The Brooklyn Nets waived Hunter Tyson .,1641816
+2026,2026-02-06,waived,KJ Simpson,simpskj01,CHO,,The Charlotte Hornets waived KJ Simpson .,1642354
+2026,2026-02-06,waived,Chris Youngblood,youngch01,OKC,,The Oklahoma City Thunder waived Chris Youngblood .,1642959
+2026,2026-02-06,waived,Eric Gordon,gordoer01,MEM,,The Memphis Grizzlies waived Eric Gordon .,201569
+2026,2026-02-06,waived,Dalen Terry,terryda01,NOP,,The New Orleans Pelicans waived Dalen Terry .,1631207
+2026,2026-02-06,waived,Nigel Hayes-Davis,hayesni01,MIL,,The Milwaukee Bucks waived Nigel Hayes-Davis .,1628502
+2026,2026-02-08,waived,Dario Saric,saricda01,DET,,The Detroit Pistons waived Dario Saric .,203967
+2026,2026-02-08,waived,Dante Exum,exumda01,WAS,,The Washington Wizards waived Dante Exum .,203957
+2026,2026-02-09,waived,Malaki Branham,branhma01,CHO,,The Charlotte Hornets waived Malaki Branham .,1631103
+2026,2026-02-11,waived,Jeremy Sochan,sochaje01,SAS,,The San Antonio Spurs waived Jeremy Sochan .,1631110
+2026,2026-02-13,waived,Chris Paul,paulch01,TOR,,The Toronto Raptors waived Chris Paul .,101108
+2026,2026-02-17,waived,Orlando Robinson,robinor01,ORL,,The Orlando Magic waived Orlando Robinson .,1631115
+2026,2026-02-18,waived,Johnny Juzang,juzanjo01,MIN,,The Minnesota Timberwolves waived Johnny Juzang .,1630548
+2026,2026-02-18,waived,Nikola Djurisic,djurini01,ATL,,The Atlanta Hawks waived Nikola Djurisic .,1642365
+2026,2026-02-20,waived,Emanuel Miller,milleem01,CLE,,The Cleveland Cavaliers waived Emanuel Miller .,1641801
+2026,2026-02-20,waived,Rayan Rupert,ruperra01,POR,,The Portland Trail Blazers waived Rayan Rupert .,1641712
+2026,2026-02-23,waived,Stanley Umude,umudest01,SAS,,The San Antonio Spurs waived Stanley Umude .,1630649
+2026,2026-02-26,waived,Kyle Anderson,anderky01,MEM,,The Memphis Grizzlies waived Kyle Anderson .,203937
+2026,2026-02-27,waived,Cole Anthony,anthoco01,PHO,,The Phoenix Suns waived Cole Anthony .,1630175
+2026,2026-02-28,waived,Jules Bernard,bernaju01,MIN,,The Minnesota Timberwolves waived Jules Bernard .,1631262
+2026,2026-02-28,waived,Tyus Jones,jonesty01,DAL,,The Dallas Mavericks waived Tyus Jones .,1626145
+2026,2026-02-28,waived,Miles Kelly,kellymi02,DAL,,The Dallas Mavericks waived Miles Kelly .,1642939
+2026,2026-03-02,waived,Javonte Cooke,cookeja01,POR,,The Portland Trail Blazers waived Javonte Cooke .,1631451
+2026,2026-03-02,waived,Buddy Boeheim,boehebu01,OKC,,The Oklahoma City Thunder waived Buddy Boeheim .,1631205
+2026,2026-03-03,waived,Darius Brown II,brownda04,CLE,,The Cleveland Cavaliers waived Darius Brown II .,1642468
+2026,2026-03-04,waived,Tamar Bates,batesta01,DEN,,The Denver Nuggets waived Tamar Bates .,1642926
+2026,2026-03-09,waived,Vince Williams,willivi01,UTA,,The Utah Jazz waived Vince Williams .,1631246
+2026,2026-03-13,waived,Mo Bamba,bambamo01,UTA,,The Utah Jazz waived Mo Bamba .,1628964
+2026,2026-03-23,waived,Cam Thomas,thomaca02,MIL,,The Milwaukee Bucks waived Cam Thomas .,1630560
+2026,2026-03-30,waived,Jaden Ivey,iveyja01,CHI,,The Chicago Bulls waived Jaden Ivey .,1631093
+2026,2026-04-04,waived,Caleb Houstan,houstca01,ATL,,The Atlanta Hawks waived Caleb Houstan .,1631216
+2026,2026-04-07,waived,Bobi Klintman,klintbo01,DET,,The Detroit Pistons waived Bobi Klintman .,1641752
+2026,2026-04-10,waived,Kobe Bufkin,bufkiko01,LAL,,The Los Angeles Lakers waived Kobe Bufkin .,1641723
+2026,2026-04-10,waived,Tyreke Key,keyty01,TOR,,The Toronto Raptors waived Tyreke Key .,
+2026,2026-04-10,waived,Cameron Payne,payneca01,PHI,,The Philadelphia 76ers waived Cameron Payne .,1626166
+2026,2026-04-10,waived,Terry Rozier,roziete01,MIA,,The Miami Heat waived Terry Rozier .,1626179
+2027,2026-11-30,waived,Tony Bradley,bradlto01,UTA,,The Utah Jazz waived Tony Bradley .,1628396
+2027,2026-11-23,waived,Orlando Robinson,robinor01,CHI,,The Chicago Bulls waived Orlando Robinson .,1631115
+2027,2026-11-18,waived,Riley Minix,minixri01,CLE,,The Cleveland Cavaliers waived Riley Minix .,1642434
+2027,2026-11-16,waived,Trey Alexander,alexatr01,UTA,,The Utah Jazz waived Trey Alexander .,1641725
+2027,2026-11-16,waived,Keshon Gilbert,gilbeke01,ATL,,The Atlanta Hawks waived Keshon Gilbert .,1642933
+2027,2026-11-10,waived,Lawson Lovering,loverla01,LAL,,The Los Angeles Lakers waived Lawson Lovering .,1643133
+2027,2026-11-08,waived,Dalen Terry,terryda01,OKC,,The Oklahoma City Thunder waived Dalen Terry .,1631207
+2027,2026-11-07,waived,Carson Cooper,coopeca02,MEM,,The Memphis Grizzlies waived Carson Cooper .,
+2027,2026-11-07,waived,Tristan Enaruna,enarutr01,CLE,,The Cleveland Cavaliers waived Tristan Enaruna .,1642400
+2027,2026-11-05,waived,Riley Minix,minixri01,CLE,,The Cleveland Cavaliers waived Riley Minix .,1642434
+2027,2026-11-03,waived,Enrique Freeman,freemen01,MIN,,The Minnesota Timberwolves waived Enrique Freeman .,1642402
+2027,2026-10-28,waived,AK Okereke,okereak01,LAL,,The Los Angeles Lakers waived AK Okereke .,
+2027,2026-10-24,waived,Otega Oweh,owehot01,OKC,,The Oklahoma City Thunder waived Otega Oweh .,
+2027,2026-10-23,waived,Kevin McCullar Jr.,mcculke01,NYK,,The New York Knicks waived Kevin McCullar Jr. .,1641755
+2027,2026-10-21,waived,Blake Hinson,hinsobl01,UTA,,The Utah Jazz waived Blake Hinson .,1642396
+2027,2026-10-19,claimed,Drew Timme,timmedr01,MIN,PHO,The Phoenix Suns claimed Drew Timme on waivers from the Minnesota Timberwolves .,1631166
+2027,2026-10-19,waived,Adam Flagler,flaglad01,SAC,,The Sacramento Kings waived Adam Flagler .,1641745
+2027,2026-10-19,waived,CJ Huntley,huntlcj01,PHO,,The Phoenix Suns waived CJ Huntley .,1643047
+2027,2026-10-19,waived,Koby Brea,breako01,PHO,,The Phoenix Suns waived Koby Brea .,1642886
+2027,2026-10-19,waived,Kevin Porter Jr.,porteke02,MIL,,The Milwaukee Bucks waived Kevin Porter Jr. .,1629645
+2027,2026-10-19,waived,Micah Peavy,peavymi01,MEM,,The Memphis Grizzlies waived Micah Peavy .,1642877
+2027,2026-10-19,waived,Walter Clayton Jr.,claytwa01,MEM,,The Memphis Grizzlies waived Walter Clayton Jr. .,1642383
+2027,2026-10-19,waived,Dalton Knecht,knechda01,LAL,,The Los Angeles Lakers waived Dalton Knecht .,1642261
+2027,2026-10-19,waived,Sean Pedulla,pedulse01,HOU,,The Houston Rockets waived Sean Pedulla .,1642951
+2027,2026-10-19,waived,Dwight Powell,poweldw01,DAL,,The Dallas Mavericks waived Dwight Powell .,203939
+2027,2026-10-17,waived,Alondes Williams,willial06,WAS,,The Washington Wizards waived Alondes Williams .,1631214
+2027,2026-10-17,waived,Chris Livingston,livinch01,WAS,,The Washington Wizards waived Chris Livingston .,1641753
+2027,2026-10-17,waived,Nolan Hickman,hickmno01,WAS,,The Washington Wizards waived Nolan Hickman .,
+2027,2026-10-17,waived,Trevor Keels,keelstr01,WAS,,The Washington Wizards waived Trevor Keels .,1631211
+2027,2026-10-17,waived,Tamar Bates,batesta01,UTA,,The Utah Jazz waived Tamar Bates .,1642926
+2027,2026-10-17,waived,Jonas Aidoo,aidoojo01,UTA,,The Utah Jazz waived Jonas Aidoo .,
+2027,2026-10-17,waived,Jamarion Sharp,sharpja01,TOR,,The Toronto Raptors waived Jamarion Sharp .,
+2027,2026-10-17,waived,Tyreke Key,keyty01,TOR,,The Toronto Raptors waived Tyreke Key .,
+2027,2026-10-17,waived,Tyson Degenhart,degenty01,TOR,,The Toronto Raptors waived Tyson Degenhart .,
+2027,2026-10-17,waived,Jalen Celestine,celesja01,TOR,,The Toronto Raptors waived Jalen Celestine .,
+2027,2026-10-17,waived,Nimari Burnett,burneni01,TOR,,The Toronto Raptors waived Nimari Burnett .,
+2027,2026-10-17,waived,Jeremy Sochan,sochaje01,POR,,The Portland Trail Blazers waived Jeremy Sochan .,1631110
+2027,2026-10-17,waived,Phillip Wheeler,wheelph02,PHO,,The Phoenix Suns waived Phillip Wheeler .,1630762
+2027,2026-10-17,waived,Haywood Highsmith,highsha01,PHO,,The Phoenix Suns waived Haywood Highsmith .,1629312
+2027,2026-10-17,waived,Kennedy Chandler,chandke01,PHO,,The Phoenix Suns waived Kennedy Chandler .,1631113
+2027,2026-10-17,waived,Lamar Wilkerson,wilkela01,OKC,,The Oklahoma City Thunder waived Lamar Wilkerson .,
+2027,2026-10-17,waived,Dariq Whitehead,whiteda01,OKC,,The Oklahoma City Thunder waived Dariq Whitehead .,1641727
+2027,2026-10-17,waived,Christoph Tilly,tillych01,OKC,,The Oklahoma City Thunder waived Christoph Tilly .,
+2027,2026-10-17,waived,Buddy Boeheim,boehebu01,OKC,,The Oklahoma City Thunder waived Buddy Boeheim .,1631205
+2027,2026-10-17,waived,Nate Johnson,johnsna03,OKC,,The Oklahoma City Thunder waived Nate Johnson .,
+2027,2026-10-17,waived,Dink Pate,patedi01,NYK,,The New York Knicks waived Dink Pate .,
+2027,2026-10-17,waived,Bruce Brown,brownbr01,NYK,,The New York Knicks waived Bruce Brown .,1628971
+2027,2026-10-17,waived,Jalon Moore,mooreja05,NOP,,The New Orleans Pelicans waived Jalon Moore .,
+2027,2026-10-17,waived,Kobe Bufkin,bufkiko01,NOP,,The New Orleans Pelicans waived Kobe Bufkin .,1641723
+2027,2026-10-17,waived,Drew Timme,timmedr01,MIN,,The Minnesota Timberwolves waived Drew Timme .,1631166
+2027,2026-10-17,waived,Antonio Reeves,reevean01,MIN,,The Minnesota Timberwolves waived Antonio Reeves .,1641810
+2027,2026-10-17,waived,Norchad Omier,omierno01,MIN,,The Minnesota Timberwolves waived Norchad Omier .,1641807
+2027,2026-10-17,waived,KJ Martin,martike04,MIN,,The Minnesota Timberwolves waived KJ Martin .,1630231
+2027,2026-10-17,waived,Enrique Freeman,freemen01,MIN,,The Minnesota Timberwolves waived Enrique Freeman .,1642402
+2027,2026-10-17,waived,Jake Stephens,stephja02,MIL,,The Milwaukee Bucks waived Jake Stephens .,
+2027,2026-10-17,waived,Pete Nance,nancepe01,MIL,,The Milwaukee Bucks waived Pete Nance .,1631250
+2027,2026-10-17,waived,Marcus Garrett,garrema01,MIL,,The Milwaukee Bucks waived Marcus Garrett .,1630585
+2027,2026-10-17,waived,Bez Mbeng,mbengbe01,MIA,,The Miami Heat waived Bez Mbeng .,1643016
+2027,2026-10-17,waived,Gabe Madsen,madsega01,MIA,,The Miami Heat waived Gabe Madsen .,
+2027,2026-10-17,waived,Kylor Kelley,kelleky01,MIA,,The Miami Heat waived Kylor Kelley .,1630283
+2027,2026-10-17,waived,Ezra Ausar,ausarez01,MIA,,The Miami Heat waived Ezra Ausar .,
+2027,2026-10-17,waived,Zach Cleveland,cleveza01,MEM,,The Memphis Grizzlies waived Zach Cleveland .,
+2027,2026-10-17,waived,Aniwaniwa Tait-Jones,taitjan01,LAL,,The Los Angeles Lakers waived Aniwaniwa Tait-Jones .,
+2027,2026-10-17,waived,Rafael Castro,castrra01,LAL,,The Los Angeles Lakers waived Rafael Castro .,
+2027,2026-10-17,waived,Blake Wesley,weslebl01,LAC,,The Los Angeles Clippers waived Blake Wesley .,1631104
+2027,2026-10-17,waived,Jahmyl Telfort,telfoja01,LAC,,The Los Angeles Clippers waived Jahmyl Telfort .,1643141
+2027,2026-10-17,waived,Miye Oni,onimi01,LAC,,The Los Angeles Clippers waived Miye Oni .,1629671
+2027,2026-10-17,waived,Rienk Mast,mastri01,IND,,The Indiana Pacers waived Rienk Mast .,
+2027,2026-10-17,waived,Keba Keita,keitake01,IND,,The Indiana Pacers waived Keba Keita .,
+2027,2026-10-17,waived,James Johnson,johnsja01,IND,,The Indiana Pacers waived James Johnson .,201949
+2027,2026-10-17,waived,Caleb McConnell,mcconca01,HOU,,The Houston Rockets waived Caleb McConnell .,
+2027,2026-10-17,waived,Cameron Matthews,matthca01,HOU,,The Houston Rockets waived Cameron Matthews .,
+2027,2026-10-17,waived,Bryce Harris,harribr02,HOU,,The Houston Rockets waived Bryce Harris .,
+2027,2026-10-17,waived,Alex Toohey,tooheal01,GSW,,The Golden State Warriors waived Alex Toohey .,
+2027,2026-10-17,waived,Dalen Terry,terryda01,GSW,,The Golden State Warriors waived Dalen Terry .,1631207
+2027,2026-10-17,waived,Tyler Burton,burtoty01,GSW,,The Golden State Warriors waived Tyler Burton .,1631174
+2027,2026-10-17,waived,Brice Williams,willibr05,DET,,The Detroit Pistons waived Brice Williams .,
+2027,2026-10-17,waived,John Ukomadu,ukomajo01,DET,,The Detroit Pistons waived John Ukomadu .,
+2027,2026-10-17,waived,Emanuel Miller,milleem01,DEN,,The Denver Nuggets waived Emanuel Miller .,1641801
+2027,2026-10-17,waived,Coleman Hawkins,hawkico03,DEN,,The Denver Nuggets waived Coleman Hawkins .,
+2027,2026-10-17,waived,Dane Goodwin,goodwda02,DEN,,The Denver Nuggets waived Dane Goodwin .,
+2027,2026-10-17,waived,John Poulakidas,poulajo01,DAL,,The Dallas Mavericks waived John Poulakidas .,1642967
+2027,2026-10-17,waived,Seth Lundy,lundyse01,DAL,,The Dallas Mavericks waived Seth Lundy .,1641754
+2027,2026-10-17,waived,Noam Yaacov,yaacono01,CLE,,The Cleveland Cavaliers waived Noam Yaacov .,
+2027,2026-10-17,waived,Tre'Von Spillers,spilltr01,CLE,,The Cleveland Cavaliers waived Tre'Von Spillers .,
+2027,2026-10-17,waived,Zack Austin,austiza01,CLE,,The Cleveland Cavaliers waived Zack Austin .,
+2027,2026-10-17,waived,Rashaun Agee,ageera01,CLE,,The Cleveland Cavaliers waived Rashaun Agee .,
+2027,2026-10-17,waived,Orlando Robinson,robinor01,CHI,,The Chicago Bulls waived Orlando Robinson .,1631115
+2027,2026-10-17,waived,Drew Peterson,peterdr01,CHI,,The Chicago Bulls waived Drew Peterson .,1641809
+2027,2026-10-17,waived,Jalen Bridges,bridgja01,CHI,,The Chicago Bulls waived Jalen Bridges .,1641779
+2027,2026-10-17,waived,Brandon Boston Jr.,bostobr01,CHI,,The Chicago Bulls waived Brandon Boston Jr. .,1630527
+2027,2026-10-17,claimed,Tony Bradley,bradlto01,NYK,UTA,The Utah Jazz claimed Tony Bradley on waivers from the New York Knicks .,1628396
+2027,2026-10-17,waived,Latrell Wrightsell Jr.,wrighla02,CHO,,The Charlotte Hornets waived Latrell Wrightsell Jr. .,
+2027,2026-10-17,waived,Jarkel Joiner,joineja01,CHO,,The Charlotte Hornets waived Jarkel Joiner .,
+2027,2026-10-17,waived,Milos Uzan,uzanmi01,BOS,,The Boston Celtics waived Milos Uzan .,
+2027,2026-10-17,waived,Gabe McGlothan,mcgloga01,BOS,,The Boston Celtics waived Gabe McGlothan .,1642440
+2027,2026-10-17,waived,Hayden Gray,grayha01,BOS,,The Boston Celtics waived Hayden Gray .,1643060
+2027,2026-10-17,waived,Tucker DeVries,devritu01,BOS,,The Boston Celtics waived Tucker DeVries .,
+2027,2026-10-17,waived,Kobe Johnson,johnsko01,ATL,,The Atlanta Hawks waived Kobe Johnson .,
+2027,2026-10-17,waived,Cam Corhen,corheca01,ATL,,The Atlanta Hawks waived Cam Corhen .,
+2027,2026-10-16,waived,Johni Broome,broomjo01,MIL,,The Milwaukee Bucks waived Johni Broome .,1641780
+2027,2026-10-16,waived,Elfrid Payton,paytoel01,SAC,,The Sacramento Kings waived Elfrid Payton .,203901
+2027,2026-10-16,waived,Tristen Newton,newtotr01,SAC,,The Sacramento Kings waived Tristen Newton .,1641803
+2027,2026-10-16,waived,Viktor Lakhin,lakhivi01,SAC,,The Sacramento Kings waived Viktor Lakhin .,
+2027,2026-10-16,waived,Jameer Nelson Jr.,nelsoja02,PHI,,The Philadelphia 76ers waived Jameer Nelson Jr. .,
+2027,2026-10-16,waived,Dillon Jones,jonesdi01,PHI,,The Philadelphia 76ers waived Dillon Jones .,1641794
+2027,2026-10-16,waived,Taye Fields,fieldta01,PHI,,The Philadelphia 76ers waived Taye Fields .,
+2027,2026-10-16,waived,Cris Carroll,carrocr01,PHI,,The Philadelphia 76ers waived Cris Carroll .,
+2027,2026-10-16,waived,Kevin Knox,knoxke01,ORL,,The Orlando Magic waived Kevin Knox .,1628995
+2027,2026-10-16,waived,JD Davison,davisjd01,ORL,,The Orlando Magic waived JD Davison .,1631120
+2027,2026-10-16,waived,Malaki Branham,branhma01,ORL,,The Orlando Magic waived Malaki Branham .,1631103
+2027,2026-10-16,waived,Nate Mensah,mensana01,LAC,,The Los Angeles Clippers waived Nate Mensah .,1641877
+2027,2026-10-16,waived,Kendall Brown,brownke03,SAS,,The San Antonio Spurs waived Kendall Brown .,1631112
+2027,2026-10-16,waived,Caleb Houstan,houstca01,POR,,The Portland Trail Blazers waived Caleb Houstan .,1631216
+2027,2026-10-16,waived,Zhaire Smith,smithzh01,OKC,,The Oklahoma City Thunder waived Zhaire Smith .,1629015
+2027,2026-10-16,waived,Anthony Pritchard,pritcan01,OKC,,The Oklahoma City Thunder waived Anthony Pritchard .,
+2027,2026-10-16,waived,Andrew Holifield,holifan01,OKC,,The Oklahoma City Thunder waived Andrew Holifield .,
+2027,2026-10-16,waived,Hunter Dickinson,dickihu01,NOP,,The New Orleans Pelicans waived Hunter Dickinson .,1630621
+2027,2026-10-16,waived,Pat Connaughton,connapa01,CHO,,The Charlotte Hornets waived Pat Connaughton .,1626192
+2027,2026-10-15,waived,DaJuan Gordon,gordoda01,CHO,,The Charlotte Hornets waived DaJuan Gordon .,
+2027,2026-10-15,waived,Jon Elmore,elmorjo01,SAS,,The San Antonio Spurs waived Jon Elmore .,
+2027,2026-10-15,waived,David Muoka,muokada01,SAC,,The Sacramento Kings waived David Muoka .,
+2027,2026-10-15,waived,Ian Schieffelin,schieia01,MIA,,The Miami Heat waived Ian Schieffelin .,
+2027,2026-10-15,waived,Saint Thomas,thomasa03,PHI,,The Philadelphia 76ers waived Saint Thomas .,
+2027,2026-10-15,waived,Duke Miles,milesdu01,PHI,,The Philadelphia 76ers waived Duke Miles .,
+2027,2026-10-15,waived,Drew Eubanks,eubandr01,NYK,,The New York Knicks waived Drew Eubanks .,1629234
+2027,2026-10-15,waived,Tony Bradley,bradlto01,NYK,,The New York Knicks waived Tony Bradley .,1628396
+2027,2026-10-15,waived,Ochai Agbaji,agbajoc01,NYK,,The New York Knicks waived Ochai Agbaji .,1630534
+2027,2026-10-15,waived,Fletcher Loyer,loyerfl01,LAC,,The Los Angeles Clippers waived Fletcher Loyer .,
+2027,2026-10-15,waived,Jorge Diaz Graham,diazgjo01,DAL,,The Dallas Mavericks waived Jorge Diaz Graham .,
+2027,2026-10-15,waived,Wyatt Fricks,frickwy01,CHO,,The Charlotte Hornets waived Wyatt Fricks .,
+2027,2026-10-15,waived,Ben Humrichous,humribe01,BRK,,The Brooklyn Nets waived Ben Humrichous .,
+2027,2026-10-15,waived,Giorgi Bezhanishvili,bezhagi01,ATL,,The Atlanta Hawks waived Giorgi Bezhanishvili .,
+2027,2026-10-15,waived,Guillermo Diaz Graham,diazggu01,DAL,,The Dallas Mavericks waived Guillermo Diaz Graham .,
+2027,2026-10-14,waived,Jahmir Young,youngja05,LAL,,The Los Angeles Lakers waived Jahmir Young .,1642443
+2027,2026-10-14,waived,Chance Moore,moorech01,UTA,,The Utah Jazz waived Chance Moore .,
+2027,2026-10-14,waived,Taylor Funk,funkta01,UTA,,The Utah Jazz waived Taylor Funk .,
+2027,2026-10-14,waived,Terry Taylor,taylote01,SAS,,The San Antonio Spurs waived Terry Taylor .,1630678
+2027,2026-10-14,waived,DeAndre Williams,willide08,LAC,,The Los Angeles Clippers waived DeAndre Williams .,
+2027,2026-10-14,waived,Steven Crowl,crowlst01,DEN,,The Denver Nuggets waived Steven Crowl .,
+2027,2026-10-14,waived,Trey Jemison,jemistr01,TOR,,The Toronto Raptors waived Trey Jemison .,1641998
+2027,2026-10-14,waived,Malik Williams,willima11,SAS,,The San Antonio Spurs waived Malik Williams .,1642013
+2027,2026-10-14,waived,Taelon Peter,peterta01,SAS,,The San Antonio Spurs waived Taelon Peter .,1643007
+2027,2026-10-14,waived,Cole Swider,swideco01,LAL,,The Los Angeles Lakers waived Cole Swider .,1631306
+2027,2026-10-14,waived,Cam Christie,chrisca02,LAC,,The Los Angeles Clippers waived Cam Christie .,1642353
+2027,2026-10-14,waived,Jax Robinson,robinja05,CLE,,The Cleveland Cavaliers waived Jax Robinson .,
+2027,2026-10-13,waived,Pedro Bradshaw,bradspe01,DEN,,The Denver Nuggets waived Pedro Bradshaw .,
+2027,2026-10-13,waived,Mohamed Wague,waguemo01,UTA,,The Utah Jazz waived Mohamed Wague .,
+2027,2026-10-13,waived,RJ Davis,davisrj01,SAS,,The San Antonio Spurs waived RJ Davis .,
+2027,2026-10-13,waived,Isaac McKneely,mckneis01,ATL,,The Atlanta Hawks waived Isaac McKneely .,
+2027,2026-10-12,waived,Yuki Kawamura,kawamyu01,LAC,,The Los Angeles Clippers waived Yuki Kawamura .,1642530
+2027,2026-10-12,waived,Caleb Houstan,houstca01,NOP,,The New Orleans Pelicans waived Caleb Houstan .,1631216
+2027,2026-10-12,waived,Chucky Hepburn,hepbuch01,TOR,,The Toronto Raptors waived Chucky Hepburn .,1642935
+2027,2026-10-12,waived,Lonnie Walker,walkelo01,DEN,,The Denver Nuggets waived Lonnie Walker .,1629022
+2027,2026-10-12,waived,Chris Mantis,mantich01,DAL,,The Dallas Mavericks waived Chris Mantis .,
+2027,2026-10-12,waived,Darin Green,greenda03,DAL,,The Dallas Mavericks waived Darin Green .,
+2027,2026-10-12,waived,Matt Cross,crossma01,DAL,,The Dallas Mavericks waived Matt Cross .,
+2027,2026-10-12,waived,Aaron Nkrumah,nkrumaa01,SAC,,The Sacramento Kings waived Aaron Nkrumah .,
+2027,2026-10-12,waived,Damari Monsanto,monsada01,SAC,,The Sacramento Kings waived Damari Monsanto .,
+2027,2026-10-11,waived,Miles Kelly,kellymi02,GSW,,The Golden State Warriors waived Miles Kelly .,1642939
+2027,2026-10-11,waived,Skal Labissiere,labissk01,WAS,,The Washington Wizards waived Skal Labissiere .,1627746
+2027,2026-10-11,waived,Dain Dainja,dainjda01,BRK,,The Brooklyn Nets waived Dain Dainja .,
+2027,2026-10-11,waived,Dion Brown,browndi02,BRK,,The Brooklyn Nets waived Dion Brown .,
+2027,2026-10-10,waived,Christian Koloko,kolokch01,NOP,,The New Orleans Pelicans waived Christian Koloko .,1631132
+2027,2026-10-09,waived,William Kyle,kyleiwi01,LAL,,The Los Angeles Lakers waived William Kyle .,
+2027,2026-10-09,waived,Kadary Richmond,richmka01,CLE,,The Cleveland Cavaliers waived Kadary Richmond .,1642955
+2027,2026-10-09,waived,Curtis Jones,jonescu01,CLE,,The Cleveland Cavaliers waived Curtis Jones .,1642938
+2027,2026-10-08,waived,Lester Quinones,quinole01,MIA,,The Miami Heat waived Lester Quinones .,1631311
+2027,2026-10-08,waived,J'Vonne Hadley,hadlejv01,MIA,,The Miami Heat waived J'Vonne Hadley .,
+2027,2026-10-08,waived,Dennis Smith,smithde03,MIA,,The Miami Heat waived Dennis Smith .,1628372
+2027,2026-10-07,waived,Trhae Mitchell,mitchtr01,SAC,,The Sacramento Kings waived Trhae Mitchell .,
+2027,2026-10-07,waived,Jaylen Martin,martija02,POR,,The Portland Trail Blazers waived Jaylen Martin .,1641798
+2027,2026-10-06,waived,Johnell Davis,davisjo08,ORL,,The Orlando Magic waived Johnell Davis .,
+2027,2026-10-06,waived,Terrell Brown,brownte02,UTA,,The Utah Jazz waived Terrell Brown .,
+2027,2026-10-06,waived,Robert McCray,mccraro02,OKC,,The Oklahoma City Thunder waived Robert McCray .,
+2027,2026-10-06,waived,Fletcher Loyer,loyerfl01,LAC,,The Los Angeles Clippers waived Fletcher Loyer .,
+2027,2026-10-05,waived,Mike Sharavjamts,sharami01,ORL,,The Orlando Magic waived Mike Sharavjamts .,
+2027,2026-10-05,waived,Jazian Gortman,gortmja01,WAS,,The Washington Wizards waived Jazian Gortman .,1641789
+2027,2026-10-05,waived,Isaiah Stevens,steveis01,CHI,,The Chicago Bulls waived Isaiah Stevens .,1641815
+2027,2026-10-05,waived,Andre Jackson Jr.,jacksan01,TOR,,The Toronto Raptors waived Andre Jackson Jr. .,1641748
+2027,2026-10-05,waived,John Butler,butlejo01,MIL,,The Milwaukee Bucks waived John Butler .,1631219
+2027,2026-10-04,waived,Sean East II,eastse01,SAC,,The Sacramento Kings waived Sean East II .,
+2027,2026-10-04,waived,Viktor Lakhin,lakhivi01,SAC,,The Sacramento Kings waived Viktor Lakhin .,
+2027,2026-10-02,waived,Jordan Hawkins,hawkijo01,MEM,,The Memphis Grizzlies waived Jordan Hawkins .,1641722
+2027,2026-10-02,waived,Steve Settle,settlst01,WAS,,The Washington Wizards waived Steve Settle .,
+2027,2026-10-01,waived,Jaelen House,houseja01,UTA,,The Utah Jazz waived Jaelen House .,
+2027,2026-10-01,waived,Rafael Castro,castrra01,HOU,,The Houston Rockets waived Rafael Castro .,
+2027,2026-10-01,waived,Peter Suder,suderpe01,CHI,,The Chicago Bulls waived Peter Suder .,
+2027,2026-09-30,waived,N'Faly Dante,nfalyda01,NYK,,The New York Knicks waived N'Faly Dante .,1642368
+2027,2026-09-30,waived,Lee Hyun-jung,leehy01,POR,,The Portland Trail Blazers waived Lee Hyun-jung .,
+2027,2026-09-30,waived,John Konchar,konchjo01,NYK,,The New York Knicks waived John Konchar .,1629723
+2027,2026-09-30,waived,Toby Okani,okanito01,NYK,,The New York Knicks waived Toby Okani .,1643253
+2027,2026-09-30,waived,KJ Simpson,simpskj01,DEN,,The Denver Nuggets waived KJ Simpson .,1642354
+2027,2026-09-30,waived,Marquel Sutton,suttoma02,CHI,,The Chicago Bulls waived Marquel Sutton .,
+2027,2026-09-28,waived,Lawson Lovering,loverla01,MEM,,The Memphis Grizzlies waived Lawson Lovering .,1643133
+2027,2026-09-28,waived,Rob Dillingham,dilliro01,CHO,,The Charlotte Hornets waived Rob Dillingham .,1642265
+2027,2026-09-27,waived,Nick Boyd,boydni01,GSW,,The Golden State Warriors waived Nick Boyd .,
+2027,2026-09-27,waived,Gary Harris,harriga01,DET,,The Detroit Pistons waived Gary Harris .,203914
+2027,2026-09-27,waived,Meechie Johnson Jr.,johnsme02,LAL,,The Los Angeles Lakers waived Meechie Johnson Jr. .,
+2027,2026-09-27,waived,KeShawn Murphy,murphke02,WAS,,The Washington Wizards waived KeShawn Murphy .,
+2027,2026-09-27,waived,Nick Pringle,pringni01,BRK,,The Brooklyn Nets waived Nick Pringle .,
+2027,2026-09-27,waived,Chase Ross,rossch01,LAL,,The Los Angeles Lakers waived Chase Ross .,
+2027,2026-09-27,waived,Bryson Warren,warrebr01,DET,,The Detroit Pistons waived Bryson Warren .,
+2027,2026-09-26,waived,Yuri Collins,colliyu01,MEM,,The Memphis Grizzlies waived Yuri Collins .,1641879
+2027,2026-09-26,waived,Eric Dixon,dixoner01,MEM,,The Memphis Grizzlies waived Eric Dixon .,
+2027,2026-09-26,waived,Brendan Hausen,hausebr01,MEM,,The Memphis Grizzlies waived Brendan Hausen .,
+2027,2026-09-26,waived,Kira Lewis Jr.,lewiski01,MEM,,The Memphis Grizzlies waived Kira Lewis Jr. .,1630184
+2027,2026-09-26,waived,Jason Preston,prestja01,LAC,,The Los Angeles Clippers waived Jason Preston .,1630554
+2027,2026-09-26,waived,Hunter Sallis,sallihu01,LAC,,The Los Angeles Clippers waived Hunter Sallis .,1642282
+2027,2026-09-26,waived,Jaden Akins,akinsja01,NYK,,The New York Knicks waived Jaden Akins .,
+2027,2026-09-26,waived,Ryan Nembhard,nembhry01,CHO,,The Charlotte Hornets waived Ryan Nembhard .,1642948
+2027,2026-09-25,waived,Gabe Levin,levinga01,SAC,,The Sacramento Kings waived Gabe Levin .,
+2027,2026-09-25,waived,Houston Mallette,malleho01,CHI,,The Chicago Bulls waived Houston Mallette .,
+2027,2026-09-25,waived,Tyrone Marshall Jr.,marshty02,SAC,,The Sacramento Kings waived Tyrone Marshall Jr. .,
+2027,2026-09-25,waived,D'Angelo Russell,russeda01,MEM,,The Memphis Grizzlies waived D'Angelo Russell .,1626156
+2027,2026-09-25,waived,Jamarion Sharp,sharpja01,LAC,,The Los Angeles Clippers waived Jamarion Sharp .,
+2027,2026-09-25,waived,Romeo Weems,weemsro01,DET,,The Detroit Pistons waived Romeo Weems .,
+2027,2026-09-24,waived,Ibrahima Diallo,diallib01,UTA,,The Utah Jazz waived Ibrahima Diallo .,
+2027,2026-09-24,waived,Miles Barnstable,barnsmi01,SAS,,The San Antonio Spurs waived Miles Barnstable .,
+2027,2026-09-24,waived,Mark Sears,searsma01,POR,,The Portland Trail Blazers waived Mark Sears .,1641813
+2027,2026-09-24,waived,Barry Dunning,dunniba01,POR,,The Portland Trail Blazers waived Barry Dunning .,
+2027,2026-09-24,waived,Keylan Boone,booneke01,POR,,The Portland Trail Blazers waived Keylan Boone .,
+2027,2026-09-24,waived,Nate Santos,santona01,MIN,,The Minnesota Timberwolves waived Nate Santos .,
+2027,2026-09-24,waived,Payton Sandfort,sandfpa01,MIN,,The Minnesota Timberwolves waived Payton Sandfort .,1642362
+2027,2026-09-24,waived,Johni Broome,broomjo01,LAC,,The Los Angeles Clippers waived Johni Broome .,1641780
+2027,2026-09-24,waived,Jordan Riley,rileyjo01,DET,,The Detroit Pistons waived Jordan Riley .,
+2027,2026-09-24,waived,Keon Johnson,johnske07,ATL,,The Atlanta Hawks waived Keon Johnson .,1630553
+2027,2026-09-24,waived,John Camden,camdejo01,PHO,,The Phoenix Suns waived John Camden .,
+2027,2026-09-24,waived,Corey Camper,campeco01,PHO,,The Phoenix Suns waived Corey Camper .,
+2027,2026-09-24,waived,Sam Hoiberg,hoibesa01,PHO,,The Phoenix Suns waived Sam Hoiberg .,
+2027,2026-09-24,waived,Justin Harmon,harmoju01,UTA,,The Utah Jazz waived Justin Harmon .,
+2027,2026-09-24,waived,A.J. Hoggard,hoggaaj01,TOR,,The Toronto Raptors waived A.J. Hoggard .,
+2027,2026-09-23,waived,Samson Johnson,johnssa01,POR,,The Portland Trail Blazers waived Samson Johnson .,
+2027,2026-09-23,waived,Mark Armstrong,armstma01,POR,,The Portland Trail Blazers waived Mark Armstrong .,
+2027,2026-09-23,waived,Jayden Nunn,nunnja01,SAS,,The San Antonio Spurs waived Jayden Nunn .,
+2027,2026-09-23,waived,Boopie Miller,millebo03,DEN,,The Denver Nuggets waived Boopie Miller .,
+2027,2026-09-23,waived,Au'Diese Toney,toneyau01,ORL,,The Orlando Magic waived Au'Diese Toney .,
+2027,2026-09-23,waived,Ace Baldwin Jr.,baldwac01,ORL,,The Orlando Magic waived Ace Baldwin Jr. .,
+2027,2026-09-23,waived,Ricky Council IV,councri01,ORL,,The Orlando Magic waived Ricky Council IV .,1641741
+2027,2026-09-23,waived,Jarron Cumberland,cumbeja01,ORL,,The Orlando Magic waived Jarron Cumberland .,1629600
+2027,2026-09-22,waived,Solomon Washington,washiso01,NOP,,The New Orleans Pelicans waived Solomon Washington .,
+2027,2026-09-22,waived,Drake Allen,allendr01,DET,,The Detroit Pistons waived Drake Allen .,
+2027,2026-09-22,waived,Keonte Jones,joneske06,DEN,,The Denver Nuggets waived Keonte Jones .,
+2027,2026-09-22,waived,Reese Dixon-Waters,dixonre01,DEN,,The Denver Nuggets waived Reese Dixon-Waters .,
+2027,2026-09-22,waived,DJ Armstrong,armstdj01,CHO,,The Charlotte Hornets waived DJ Armstrong .,
+2027,2026-09-22,claimed,Bez Mbeng,mbengbe01,CHO,MIA,The Miami Heat claimed Bez Mbeng on waivers from the Charlotte Hornets .,1643016
+2027,2026-09-22,waived,Jalen Crutcher,crutcja01,MIN,,The Minnesota Timberwolves waived Jalen Crutcher .,1630622
+2027,2026-09-22,waived,Tre Carroll,carrotr01,CHO,,The Charlotte Hornets waived Tre Carroll .,
+2027,2026-09-21,waived,Jalen Warley,warleja01,IND,,The Indiana Pacers waived Jalen Warley .,
+2027,2026-09-21,waived,Kowacie Reeves Jr.,reeveko01,IND,,The Indiana Pacers waived Kowacie Reeves Jr. .,
+2027,2026-09-21,waived,Obi Agbim,agbimob01,GSW,,The Golden State Warriors waived Obi Agbim .,
+2027,2026-09-21,waived,Dominique Daniels,daniedo01,NOP,,The New Orleans Pelicans waived Dominique Daniels .,
+2027,2026-09-21,waived,Aaron Scott,scottaa01,BRK,,The Brooklyn Nets waived Aaron Scott .,
+2027,2026-09-21,waived,DJ Rodman,rodmadj01,BRK,,The Brooklyn Nets waived DJ Rodman .,
+2027,2026-09-20,waived,Bez Mbeng,mbengbe01,CHO,,The Charlotte Hornets waived Bez Mbeng .,1643016
+2027,2026-09-19,waived,Markquis Nowell,nowelma01,NOP,,The New Orleans Pelicans waived Markquis Nowell .,1641806
+2027,2026-09-19,waived,Stevie Thompson,thompst02,MIN,,The Minnesota Timberwolves waived Stevie Thompson .,
+2027,2026-09-19,waived,Elias Ralph,ralphel01,GSW,,The Golden State Warriors waived Elias Ralph .,
+2027,2026-09-18,waived,Will Baker,bakerwi01,ATL,,The Atlanta Hawks waived Will Baker .,
+2027,2026-09-18,waived,Jules Bernard,bernaju01,MIN,,The Minnesota Timberwolves waived Jules Bernard .,1631262
+2027,2026-09-18,waived,Jacksen Moni,monija01,GSW,,The Golden State Warriors waived Jacksen Moni .,
+2027,2026-09-18,waived,David Stockton,stockda01,PHO,,The Phoenix Suns waived David Stockton .,204065
+2027,2026-09-18,waived,Anton Watson,watsoan02,LAL,,The Los Angeles Lakers waived Anton Watson .,1641817
+2027,2026-09-17,waived,Sean McNeil,mcneise01,CLE,,The Cleveland Cavaliers waived Sean McNeil .,
+2027,2026-09-17,waived,Jordan Schakel,schakjo01,PHO,,The Phoenix Suns waived Jordan Schakel .,1630648
+2027,2026-09-16,waived,Aziz Bandaogo,bandaaz01,NOP,,The New Orleans Pelicans waived Aziz Bandaogo .,
+2027,2026-09-16,waived,Deivon Smith,smithde04,GSW,,The Golden State Warriors waived Deivon Smith .,
+2027,2026-09-16,waived,Chance McMillian,mcmilch02,GSW,,The Golden State Warriors waived Chance McMillian .,
+2027,2026-09-16,waived,Liam Robbins,robbili01,NYK,,The New York Knicks waived Liam Robbins .,1641857
+2027,2026-09-15,waived,Wade Taylor IV,taylowa01,IND,,The Indiana Pacers waived Wade Taylor IV .,
+2027,2026-09-15,waived,M.J. Iraldi,iraldmj01,IND,,The Indiana Pacers waived M.J. Iraldi .,
+2027,2026-09-15,waived,Cameron Hildreth,hildrca01,IND,,The Indiana Pacers waived Cameron Hildreth .,
+2027,2026-09-15,waived,Paul Zilinskas,zilinpa01,NYK,,The New York Knicks waived Paul Zilinskas .,
+2027,2026-09-15,waived,Toby Okani,okanito01,NYK,,The New York Knicks waived Toby Okani .,1643253
+2027,2026-09-15,waived,Mitch Mascari,mascami01,NYK,,The New York Knicks waived Mitch Mascari .,
+2027,2026-09-15,waived,Nick Jourdain,jourdni01,NYK,,The New York Knicks waived Nick Jourdain .,
+2027,2026-09-15,waived,Jaden Akins,akinsja01,NYK,,The New York Knicks waived Jaden Akins .,
+2027,2026-09-15,waived,Igor Milicic,milicig01,NYK,,The New York Knicks waived Igor Milicic .,
+2027,2026-09-15,waived,Johnny O'Neil,oneiljo01,NOP,,The New Orleans Pelicans waived Johnny O'Neil .,
+2027,2026-09-15,waived,Keion Brooks Jr.,brookke02,IND,,The Indiana Pacers waived Keion Brooks Jr. .,1631232
+2027,2026-09-15,waived,Basheer Jihad,jihadba01,DET,,The Detroit Pistons waived Basheer Jihad .,
+2027,2026-09-15,waived,Dawson Garcia,garcida01,DET,,The Detroit Pistons waived Dawson Garcia .,
+2027,2026-09-15,waived,Isaiah Wong,wongis01,BRK,,The Brooklyn Nets waived Isaiah Wong .,1631209
+2027,2026-09-15,waived,Dwight Murray Jr.,murradw01,BRK,,The Brooklyn Nets waived Dwight Murray Jr. .,
+2027,2026-09-14,waived,Christian Shumate,shumach01,NOP,,The New Orleans Pelicans waived Christian Shumate .,
+2027,2026-09-14,waived,Caleb Grill,grillca01,BOS,,The Boston Celtics waived Caleb Grill .,
+2027,2026-09-11,waived,Hank Morgan,morgaha02,BOS,,The Boston Celtics waived Hank Morgan .,
+2027,2026-09-11,waived,Devin Carter,cartede02,ATL,,The Atlanta Hawks waived Devin Carter .,1642269
+2027,2026-09-11,waived,LaMont Butler,butlela02,ATL,,The Atlanta Hawks waived LaMont Butler .,
+2027,2026-09-10,waived,Keyshawn Bryant,bryanke01,ATL,,The Atlanta Hawks waived Keyshawn Bryant .,
+2027,2026-09-09,waived,Taj Gibson,gibsota01,NOP,,The New Orleans Pelicans waived Taj Gibson .,201959
+2027,2026-09-09,waived,Devon Higgs,higgsde01,ATL,,The Atlanta Hawks waived Devon Higgs .,
+2027,2026-09-07,waived,Kobe Stewart,stewako01,CHO,,The Charlotte Hornets waived Kobe Stewart .,
+2027,2026-09-04,waived,Jarkel Joiner,joineja01,CHO,,The Charlotte Hornets waived Jarkel Joiner .,
+2027,2026-09-03,waived,Kyle Mangas,mangaky01,CHO,,The Charlotte Hornets waived Kyle Mangas .,
+2027,2026-09-02,waived,Trey Townsend,townstr01,CHO,,The Charlotte Hornets waived Trey Townsend .,
+2027,2026-09-02,waived,Matthew Murrell,murrema01,UTA,,The Utah Jazz waived Matthew Murrell .,
+2027,2026-09-01,waived,Josiah Allick,allicjo01,CHO,,The Charlotte Hornets waived Josiah Allick .,
+2027,2026-08-29,waived,John Konchar,konchjo01,MIN,,The Minnesota Timberwolves waived John Konchar .,1629723
+2027,2026-08-28,waived,Julian Reese,reeseju01,DEN,,The Denver Nuggets waived Julian Reese .,1642882
+2027,2026-08-28,waived,Cam Whitmore,whitmca01,CLE,,The Cleveland Cavaliers waived Cam Whitmore .,1641715
+2027,2026-08-26,waived,Tristen Newton,newtotr01,HOU,,The Houston Rockets waived Tristen Newton .,1641803
+2027,2026-08-21,waived,Klay Thompson,thompkl01,DAL,,The Dallas Mavericks waived Klay Thompson .,202691
+2027,2026-08-18,waived,Hunter Dickinson,dickihu01,NOP,,The New Orleans Pelicans waived Hunter Dickinson .,1630621
+2027,2026-08-13,waived,Ethan Thompson,thompet01,IND,,The Indiana Pacers waived Ethan Thompson .,1630679
+2027,2026-08-12,waived,Haywood Highsmith,highsha01,PHO,,The Phoenix Suns waived Haywood Highsmith .,1629312
+2027,2026-08-08,waived,Sean Pedulla,pedulse01,LAC,,The Los Angeles Clippers waived Sean Pedulla .,1642951
+2027,2026-08-05,waived,JD Davison,davisjd01,HOU,,The Houston Rockets waived JD Davison .,1631120
+2027,2026-07-30,waived,Mouhamadou Gueye,gueyemo01,CHO,,The Charlotte Hornets waived Mouhamadou Gueye .,1631338
+2027,2026-07-27,waived,Isaiah Stevens,steveis01,SAC,,The Sacramento Kings waived Isaiah Stevens .,1641815
+2027,2026-07-26,waived,Dalen Terry,terryda01,PHI,,The Philadelphia 76ers waived Dalen Terry .,1631207
+2027,2026-07-25,waived,Kentavious Caldwell-Pope,caldwke01,MEM,,The Memphis Grizzlies waived Kentavious Caldwell-Pope .,203484
+2027,2026-07-22,waived,Emanuel Miller,milleem01,SAS,,The San Antonio Spurs waived Emanuel Miller .,1641801
+2027,2026-07-22,waived,Peter Suder,suderpe01,LAL,,The Los Angeles Lakers waived Peter Suder .,
+2027,2026-07-20,waived,Tyler Smith,smithty02,DAL,,The Dallas Mavericks waived Tyler Smith .,1641890
+2027,2026-07-20,waived,Taelon Peter,peterta01,IND,,The Indiana Pacers waived Taelon Peter .,1643007
+2027,2026-07-10,waived,Malachi Smith,smithma02,BRK,,The Brooklyn Nets waived Malachi Smith .,1641869
+2027,2026-07-10,claimed,Micah Potter,pottemi01,IND,POR,The Portland Trail Blazers claimed Micah Potter on waivers from the Indiana Pacers .,1630695
+2027,2026-07-09,waived,Dalano Banton,bantoda01,BOS,,The Boston Celtics waived Dalano Banton .,1630625
+2027,2026-07-08,waived,Micah Potter,pottemi01,IND,,The Indiana Pacers waived Micah Potter .,1630695
+2027,2026-07-08,waived,Jonas Valanciunas,valanjo01,DEN,,The Denver Nuggets waived Jonas Valanciunas .,202685
+2027,2026-07-06,waived,DeMar DeRozan,derozde01,SAC,,The Sacramento Kings waived DeMar DeRozan .,201942
+2027,2026-07-06,waived,Tosan Evbuomwan,evbuoto01,CHO,,The Charlotte Hornets waived Tosan Evbuomwan .,1641787
+2027,2026-07-03,waived,Pete Nance,nancepe01,MIL,,The Milwaukee Bucks waived Pete Nance .,1631250
+2027,2026-07-02,waived,Payton Sandfort,sandfpa01,OKC,,The Oklahoma City Thunder waived Payton Sandfort .,1642362
+2027,2026-07-01,waived,Leaky Black,blackle01,WAS,,The Washington Wizards waived Leaky Black .,1641778
+2027,2026-06-30,waived,Kam Jones,joneska03,CHI,,The Chicago Bulls waived Kam Jones .,1642880
+2027,2026-06-27,waived,Jonathan Isaac,isaacjo01,ORL,,The Orlando Magic waived Jonathan Isaac .,1628371

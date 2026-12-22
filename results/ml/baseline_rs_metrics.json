@@ -1,0 +1,57 @@
+{
+  "model": "Regular-season stats only",
+  "features": [
+    "rs_ppg",
+    "rs_rpg",
+    "rs_apg",
+    "rs_bpg",
+    "rs_spg",
+    "rs_ts_pct",
+    "rs_gp",
+    "rs_mpg",
+    "rs_bpm"
+  ],
+  "hyperparams": {
+    "n_estimators": 360,
+    "learning_rate": 0.0112,
+    "max_depth": 2,
+    "min_child_weight": 3.8,
+    "subsample": 0.8,
+    "colsample_bytree": 0.6,
+    "gamma": 0.2,
+    "reg_lambda": 1.125,
+    "reg_alpha": 0.012,
+    "scale_pos_weight": 1.0
+  },
+  "train_seasons": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "test_seasons": [
+    2025,
+    2026
+  ],
+  "cv_mean_pr_auc": 0.15422454240528635,
+  "test_metrics": {
+    "PR-AUC": 0.1563066324375264,
+    "chance PR-AUC (trade rate)": 0.12572254335260116,
+    "PR-AUC lift over chance": 1.243266547664003,
+    "ROC-AUC": 0.5328773629714069,
+    "Brier score": 0.10976072400808334,
+    "log loss": 0.37796303629875183,
+    "precision in top 10%": 0.17391304347826086,
+    "threshold": 0.09442770481109619,
+    "flagged as traded": 587.0,
+    "precision": 0.12776831345826234,
+    "recall": 0.8620689655172413,
+    "F1": 0.22255192878338279,
+    "PR-AUC 95% CI": "0.117 to 0.224"
+  }
+}

@@ -1,0 +1,44 @@
+feature,mean |SHAP|,group
+age,0.124098934,Player performance
+years_in_nba,0.09391394,Player performance
+avg_gp_last_3,0.089841045,Player performance
+salary_pct_of_cap,0.08090642,Contract and payroll
+rs_ts_pct,0.07583192,Player performance
+po_bpm,0.07169744,Player performance
+rs_bpm,0.06986025,Player performance
+rs_ppg,0.05794802,Player performance
+avg_ppg_last_3,0.05328899,Player performance
+years_remaining,0.049760494,Contract and payroll
+avg_mpg_last_3,0.04109395,Player performance
+po_mpg,0.03887885,Player performance
+rs_spg,0.022315893,Player performance
+avg_apg_last_3,0.021409225,Player performance
+rs_gp,0.020637656,Player performance
+rs_mpg,0.020629086,Player performance
+rs_bpg,0.019212216,Player performance
+avg_rpg_last_3,0.019162837,Player performance
+payroll_pct_of_cap,0.016683776,Contract and payroll
+po_ts_pct,0.015249496,Player performance
+po_bpg,0.014151964,Player performance
+po_rpg,0.013947545,Player performance
+po_ppg,0.013401313,Player performance
+po_apg,0.012004774,Player performance
+avg_bpm_last_3,0.009258362,Player performance
+dollars_vs_cap_pct_cap,0.00852678,Contract and payroll
+rs_rpg,0.0077274535,Player performance
+win_pct,0.0058607413,Team performance
+dollars_vs_tax_pct_cap,0.00466836,Contract and payroll
+avg_playoff_round_last_5,0.0034123093,Team performance
+dollars_vs_first_apron_pct_cap,0.0033210006,Contract and payroll
+rs_apg,0.0023631563,Player performance
+playoff_appearances_last_5,0.00081331294,Team performance
+furthest_playoff_round,0.0007432514,Team performance
+min_salary_over_cap,0.00050763093,Contract and payroll
+conference_seed,0.0002848911,Team performance
+po_spg,0.0,Player performance
+min_salary_contract,0.0,Contract and payroll
+made_playoffs,0.0,Team performance
+over_tax,0.0,Contract and payroll
+over_cap,0.0,Contract and payroll
+is_two_way,0.0,Contract and payroll
+over_first_apron,0.0,Contract and payroll
